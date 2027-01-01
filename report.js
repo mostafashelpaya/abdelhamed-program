@@ -70,36 +70,33 @@
   function ui() {
     var css = document.createElement('style');
     css.textContent =
-      '.rp-bar{position:fixed;right:14px;bottom:82px;z-index:9998;display:flex;gap:8px;font-family:inherit}' +
-      '.rp-btn{appearance:none;border:1px solid rgba(194,169,127,.5);background:#15120f;color:#e8dcc6;border-radius:14px;padding:8px 13px;font-size:12.5px;line-height:1.25;cursor:pointer;text-align:center}' +
+      '.rp-bar{position:fixed;left:14px;bottom:80px;z-index:58;display:flex;gap:8px;font-family:inherit}' +
+      '.rp-btn{appearance:none;border:1px solid rgba(241,244,243,.18);background:#10151d;color:#f1f4f3;border-radius:999px;padding:8px 13px;font-size:12.5px;line-height:1.25;cursor:pointer;text-align:center}' +
       '.rp-btn:active{transform:translateY(1px)}' +
-      '.rp-btn .rp-ar{display:block;font-size:11.5px;color:#c2a97f;margin-top:2px}' +
-      '.rp-panel{position:fixed;right:14px;bottom:138px;z-index:9998;width:min(320px,calc(100vw - 28px));background:#141110;border:1px solid rgba(194,169,127,.35);border-radius:14px;padding:14px;color:#efe6d6;font-size:13px;box-shadow:0 18px 40px rgba(0,0,0,.55)}' +
+      '.rp-btn .rp-ar{display:block;font-size:11px;color:#9ba4a1;margin-top:2px}' +
+      '.rp-panel{position:fixed;left:14px;bottom:136px;z-index:59;width:min(320px,calc(100vw - 28px));background:#10151d;border:1px solid rgba(241,244,243,.16);border-radius:16px;padding:14px;color:#f1f4f3;font-size:13px;box-shadow:0 18px 40px rgba(0,0,0,.55)}' +
       '.rp-panel[hidden]{display:none}' +
       '.rp-panel .rp-h{font-size:14px;font-weight:600}' +
-      '.rp-panel .rp-h .rp-ar{display:block;font-size:12.5px;font-weight:400;color:#b8a488;margin-top:2px}' +
-      '.rp-panel label{display:block;margin:10px 0 4px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#a4917a}' +
+      '.rp-panel .rp-h .rp-ar{display:block;font-size:12.5px;font-weight:400;color:#9ba4a1;margin-top:2px}' +
+      '.rp-panel label{display:block;margin:10px 0 4px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#7d8280}' +
       '.rp-panel label .rp-ar{display:block;letter-spacing:0;text-transform:none;font-size:12px;margin-top:1px}' +
-      '.rp-panel input,.rp-panel textarea{width:100%;box-sizing:border-box;background:#0d0b0a;border:1px solid rgba(255,255,255,.12);border-radius:8px;color:#efe6d6;padding:8px;font-family:inherit;font-size:13px}' +
+      '.rp-panel input,.rp-panel textarea{width:100%;box-sizing:border-box;background:#0b1016;border:1px solid rgba(255,255,255,.12);border-radius:8px;color:#efe6d6;padding:8px;font-family:inherit;font-size:13px}' +
       '.rp-panel .rp-row{display:flex;gap:8px;margin-top:12px}' +
-      '.rp-panel .rp-send{flex:1;background:#c2a97f;border:0;border-radius:8px;color:#1a1410;font-weight:600;padding:9px;cursor:pointer;line-height:1.25}' +
+      '.rp-panel .rp-send{flex:1;background:#12b981;border:0;border-radius:8px;color:#08130f;font-weight:600;padding:9px;cursor:pointer;line-height:1.25}' +
       '.rp-panel .rp-send .rp-ar{display:block;font-weight:400;font-size:11.5px}' +
       '.rp-panel .rp-cancel{background:none;border:1px solid rgba(255,255,255,.16);border-radius:8px;color:#d6cbb8;padding:9px 12px;cursor:pointer;line-height:1.25}' +
       '.rp-panel .rp-cancel .rp-ar{display:block;font-size:11.5px}' +
-      '.rp-note{margin-top:8px;font-size:12px;color:#a4917a;min-height:14px}';
+      '.rp-note{margin-top:8px;font-size:12px;color:#7d8280;min-height:14px}';
     document.head.appendChild(css);
 
+    /* The page's own Finish session already reports the session, so this panel
+       carries only the check-in: one small pill, bottom left, above the bar. */
     var bar = document.createElement('div');
     bar.className = 'rp-bar';
-    var bDone = document.createElement('button');
-    bDone.className = 'rp-btn';
-    bDone.type = 'button';
-    bDone.innerHTML = 'Session done<span class="rp-ar" dir="rtl" lang="ar">خلصت السيشن</span>';
     var bChk = document.createElement('button');
     bChk.className = 'rp-btn';
     bChk.type = 'button';
     bChk.innerHTML = 'Check-in<span class="rp-ar" dir="rtl" lang="ar">متابعة</span>';
-    bar.appendChild(bDone);
     bar.appendChild(bChk);
 
     var panel = document.createElement('div');
@@ -118,11 +115,6 @@
     document.body.appendChild(bar);
     document.body.appendChild(panel);
 
-    bDone.addEventListener('click', function () {
-      reportDone(0, '', '');
-      bDone.innerHTML = 'Saved<span class="rp-ar" dir="rtl" lang="ar">اتسجلت</span>';
-      setTimeout(function () { bDone.innerHTML = 'Session done<span class="rp-ar" dir="rtl" lang="ar">خلصت السيشن</span>'; }, 2200);
-    });
     bChk.addEventListener('click', function () { panel.hidden = !panel.hidden; });
     panel.querySelector('#rp-cancel').addEventListener('click', function () { panel.hidden = true; });
     panel.querySelector('#rp-send').addEventListener('click', function () {

@@ -21,6 +21,7 @@
   --rad:18px; --rad2:14px;
 }
 html{-webkit-text-size-adjust:100%}
+[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,"Helvetica Neue",sans-serif;font-size:14px;line-height:1.75;-webkit-font-smoothing:antialiased;animation:fadeIn 260ms ease both}
 .serif,h1,h2,h3{font-family:'Instrument Serif',Georgia,serif;font-weight:300}
 .ar{font-family:"SF Arabic","Geeza Pro","Noto Sans Arabic",Inter,sans-serif;line-height:1.95;color:var(--ink-3);direction:rtl;text-align:left}
@@ -259,7 +260,7 @@ footer{margin-top:70px;padding-top:24px;border-top:1px solid var(--hair-soft);fo
   </div>
 
   <div class="tracker" id="tracker">
-    <div class="sec-h">Your sessions<span class="ar">جلساتك</span></div>
+    <div class="sec-h">Your sessions <span class="ar">جلساتك</span></div>
     <div class="crumbs" id="crumbs"></div>
     <div class="weeks" id="weeks"></div>
     <div class="tabs" id="days" hidden></div>
@@ -275,7 +276,7 @@ footer{margin-top:70px;padding-top:24px;border-top:1px solid var(--hair-soft);fo
 
 <div class="bar">
   <div class="bar-in">
-    <div class="prog">Sets <b id="cnt">0</b></div>
+    <div class="prog" id="prog" hidden>Sets <b id="cnt">0</b></div>
     <button type="button" id="reset" disabled>Reset day</button>
     <button type="button" class="solid" id="finish" disabled>Finish session</button>
   </div>
@@ -707,7 +708,8 @@ function countTotal(){
   return t;
 }
 function renderProgress(){
-  $("cnt").innerHTML = countDone() + ' <span style="color:#a2968a;font-size:12px">/ ' + countTotal() + '</span>';
+  $("cnt").innerHTML = countDone() + ' <span style="color:var(--ink-4);font-size:12px">/ ' + countTotal() + '</span>';
+  $("prog").hidden = (S.day === null);
   $("finish").disabled = (S.day === null);
   $("reset").disabled = (S.day === null);
 }
