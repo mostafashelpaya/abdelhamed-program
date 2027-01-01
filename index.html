@@ -91,7 +91,7 @@ table.blocks td b{color:var(--ink);font-weight:600}
 .wchip.done small{color:var(--teal-soft)}
 
 .tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
-@media(min-width:700px){.tabs{grid-template-columns:repeat(5,1fr)}}
+@media(min-width:700px){.tabs{grid-template-columns:repeat(4,1fr)}}
 .tab{border:1px solid var(--hair-soft);background:var(--card2);border-radius:var(--rad2);padding:16px;text-align:left;font-family:inherit;color:var(--ink-2);cursor:pointer;transition:border-color .22s,background .22s,transform .22s}
 .tab:hover{border-color:rgba(241,244,243,.26);background:#121922;transform:translateY(-1px)}
 .tab .d{font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-4)}
@@ -234,8 +234,8 @@ details.sec>summary:hover{color:var(--ink-2)}
 
   <p class="kicker">Coach Mostafa Shelpaya</p>
   <h1>Abdelhamed's Training Program<span class="ar">برنامج عبد الحميد</span></h1>
-  <p class="sub">General fitness · 5 days a week · 12 weeks
-    <span class="ar">لياقة عامة · ٥ أيام في الأسبوع · ١٢ أسبوع</span>
+  <p class="sub">General fitness · 4 days a week · 12 weeks
+    <span class="ar">لياقة عامة · ٤ أيام في الأسبوع · ١٢ أسبوع</span>
   </p>
 
   <div class="tracker" id="tracker">
@@ -250,33 +250,32 @@ details.sec>summary:hover{color:var(--ink-2)}
     <div id="exlist"></div>
   </div>
   <div class="stats" id="stats">
-    <div class="stat"><div class="k">Sessions done</div><div class="v" id="statSessions">0<small>/60</small></div></div>
-    <div class="stat"><div class="k">This week</div><div class="v" id="statWeek">0<small>/5</small></div></div>
+    <div class="stat"><div class="k">Sessions done</div><div class="v" id="statSessions">0<small>/48</small></div></div>
+    <div class="stat"><div class="k">This week</div><div class="v" id="statWeek">0<small>/4</small></div></div>
     <div class="stat"><div class="k">Last session</div><div class="v" id="statLast" style="font-size:14px">&mdash;</div></div>
   </div>
 
 
   <details class="sec"><summary class="sec-h">The plan<span class="ar">الخطة</span></summary>
     <div class="facts">
-      <div class="fact"><span>Split</span><b>Push / Pull / Legs / Upper / Lower</b><i>دفع / سحب / أرجل / علوي / سفلي</i></div>
-      <div class="fact"><span>Sessions</span><b>5 a week</b><i>٥ في الأسبوع</i></div>
+      <div class="fact"><span>Split</span><b>Upper / Lower</b><i>علوي / سفلي</i></div>
+      <div class="fact"><span>Sessions</span><b>4 a week</b><i>٤ في الأسبوع</i></div>
       <div class="fact"><span>Session</span><b>55–65 min</b><i>٥٥–٦٥ دقيقة</i></div>
       <div class="fact"><span>Equipment</span><b>Machines + DB</b><i>أجهزة ودامبل وكابل</i></div>
     </div>
-    <p>Every muscle is trained twice a week. Five sessions in the order they are written: push, pull, legs, upper, lower. If a day is missed, carry on in order.
-      <span class="ar">كل مجموعة عضلية بتشتغل مرتين في الأسبوع. خمس حصص بالترتيب اللي مكتوب: دفع، سحب، أرجل، علوي، سفلي. لو يوم فاتك، كمّل بالترتيب.</span>
+    <p>Every muscle is trained twice a week. Pick any four of your days, one rest day between lower and upper.
+      <span class="ar">كل مجموعة عضلية بتشتغل مرتين في الأسبوع. اختار أي ٤ أيام، ويوم راحة بين السفلي والعلوي.</span>
     </p>
   </details>
 
   <details class="sec"><summary class="sec-h">The week<span class="ar">الأسبوع</span></summary>
     <div class="week">
-      <div class="wday"><span>Day 1</span><b>Push</b><i>دفع</i></div>
-      <div class="wday"><span>Day 2</span><b>Pull</b><i>سحب</i></div>
-      <div class="wday"><span>Day 3</span><b>Legs</b><i>أرجل</i></div>
-      <div class="wday"><span>Day 4</span><b>Upper</b><i>علوي</i></div>
-      <div class="wday"><span>Day 5</span><b>Lower</b><i>سفلي</i></div>
+      <div class="wday"><span>Day 1</span><b>Upper A</b><i>علوي أ</i></div>
+      <div class="wday"><span>Day 2</span><b>Lower A</b><i>سفلي أ</i></div>
+      <div class="wday"><span>Day 3</span><b>Upper B</b><i>علوي ب</i></div>
+      <div class="wday"><span>Day 4</span><b>Lower B</b><i>سفلي ب</i></div>
     </div>
-  <p>Optional on two off days: 20–30 minutes of easy walking or cycling.
+    <p>Optional on two off days: 20–30 minutes of easy walking or cycling.
       <span class="ar">اختياري في يومين راحة: ٢٠–٣٠ دقيقة مشي أو دراجة بالراحة.</span>
     </p>
   </details>
@@ -349,7 +348,7 @@ function E(o){ return o; }
 
 var DAYS = [
 {
- id:"push", en:"Push", ar:"دفع", focus:"Chest, shoulders, triceps", focusA:"صدر، كتف، ترايسبس",
+ id:"ua", en:"Upper A", ar:"علوي أ", focus:"Chest, back, shoulders, arms", focusA:"صدر، ضهر، كتف، ذراع",
  ex:[
   E({n:"Chest Press Machine", ar:"جهاز دفع الصدر", t:"Chest · triceps · front delts", ta:"الصدر · الترايسبس · الكتف الأمامي",
     why:"The machine sets the path, so you can push hard with no spotter.",
@@ -358,13 +357,20 @@ var DAYS = [
     cuea:"المقابض في مستوى نص الصدر، ادفع لحد ما الذراعين يقربوا من الفرد، وارجع في ثانيتين.",
     watch:"Half reps at the top.", watcha:"نُص عدّة في الآخر.",
     clip:"chest-press-machine", shape:"l", vid:"chest press machine proper form", sets:3, rest:120, main:true}),
-  E({n:"Dumbbell Bench Press", ar:"بنش برس دامبل", t:"Chest · triceps · front delts", ta:"الصدر · الترايسبس · الكتف الأمامي",
-    why:"A deeper chest stretch than the machine gives you.",
-    whya:"مدى أعمق للصدر من الجهاز.",
-    cue:"Dumbbells level with the chest, press up and slightly in.",
-    cuea:"الدامبل في مستوى الصدر، واطلع لفوق ولفوق شوية لجوه.",
-    watch:"Dropping the weights too fast.", watcha:"النزول بسرعة.",
-    clip:null, shape:null, vid:"dumbbell bench press form", sets:3, rest:105, main:true}),
+  E({n:"Lat Pulldown", ar:"السحب العالي", t:"Lats · mid-back · biceps", ta:"اللاتس · وسط الضهر · البايسبس",
+    why:"The same pull as a pull-up, but you set the weight.",
+    whya:"نفس سحب العقلة، بس انت اللي بتحدد الوزن.",
+    cue:"Chest up, bar to the collarbone, let it rise for two seconds.",
+    cuea:"صدرك لفوق، البار لناحية الترقوة، وسيبه يطلع في ثانيتين.",
+    watch:"Leaning back and swinging.", watcha:"تترجع لورا وتستخدم وزن جسمك.",
+    clip:"lat-pulldown", shape:"l", vid:"lat pulldown proper form", sets:3, rest:105, main:true}),
+  E({n:"Seated Cable Row", ar:"السحب الأرضي بالكيبل", t:"Mid-back · lats · biceps", ta:"وسط الضهر · اللاتس · البايسبس",
+    why:"It balances all the pressing and holds your posture.",
+    whya:"بيوازن كل الدفع اللي في البرنامج وبيحافظ على وقفتك.",
+    cue:"Pull to your belly, squeeze the shoulder blades, arms long on the way out.",
+    cuea:"اسحب ناحية البطن، اضغط لوح الكتف، وسيب الذراعين يطولوا وانت راجع.",
+    watch:"Rocking the torso.", watcha:"تتحرك لورا وقدام بجسمك.",
+    clip:"seated-cable-row-45", shape:"p", vid:"seated cable row proper form", sets:3, rest:105, main:false}),
   E({n:"Dumbbell Shoulder Press", ar:"دفع الكتف بالدامبل", t:"Front and side delts · triceps", ta:"الكتف الأمامي والجانبي · الترايسبس",
     why:"Each side works alone, which keeps the shoulders even.",
     whya:"كل ناحية بتشتغل لوحدها، فالكتفين يفضلوا متساويين.",
@@ -372,60 +378,6 @@ var DAYS = [
     cuea:"ابدأ عند مستوى الودن، واطلع لفوق ولفوق شوية لجوه.",
     watch:"Arching the lower back.", watcha:"تقوّس الضهر السفلي.",
     clip:"dumbbell-shoulder-press-45", shape:"p", vid:"dumbbell shoulder press form", sets:3, rest:105, main:false}),
-  E({n:"Cable Lateral Raise", ar:"رفرفة جانبية بالكيبل", t:"Side delts", ta:"الكتف الجانبي",
-    why:"Constant tension on the side delt, which is what gives the shoulder its width.",
-    whya:"شد مستمر على الكتف الجانبي، وهو اللي بيدي الكتف عرضه.",
-    cue:"Handle in front of the hip, raise to shoulder height, lead with the elbow, two seconds down.",
-    cuea:"المقبض قدام الحوض، اطلع لمستوى الكتف، ابدأ بالكوع، وانزل في ثانيتين.",
-    watch:"Shrugging the shoulder up.", watcha:"بتشيل كتفك لفوق.",
-    clip:"cable-lateral-raise-45", shape:"p", vid:"cable lateral raise form", sets:3, rest:60, main:false}),
-  E({n:"Triceps Pushdown", ar:"دفع الترايسبس", t:"Triceps", ta:"الترايسبس",
-    why:"Direct arm work that the presses do not give you.",
-    whya:"شغل مباشر للذراع مش بتاخده من الدفع.",
-    cue:"Elbows at your sides, push down to straight arms.",
-    cuea:"الكوع جنب جسمك، ادفع لتحت لحد ما الذراعين يفردوا.",
-    watch:"Elbows drifting out.", watcha:"الكوع بيبعد عن جسمك.",
-    clip:null, shape:null, vid:"cable triceps pushdown form", sets:3, rest:75, main:false}),
-  E({n:"Push-Up", ar:"ضغط", t:"Chest · triceps · core", ta:"الصدر · الترايسبس · الوسط",
-    why:"Pressing and trunk work in one, with no equipment.",
-    whya:"دفع وشغل وسط في نفس الوقت، من غير أدوات.",
-    cue:"Body in one line, chest to a fist off the floor.",
-    cuea:"جسمك خط واحد، صدرك ينزل لحد قبضة من الأرض.",
-    watch:"Hips sagging.", watcha:"الحوض بينزل.",
-    clip:"push-up-45", shape:"p", vid:"push up proper form", sets:2, rest:60, main:false})
- ]
-},
-{
- id:"pull", en:"Pull", ar:"سحب", focus:"Back, rear delts, biceps", focusA:"ضهر، دلتا خلفي، بايسبس",
- ex:[
-  E({n:"Lat Pulldown", ar:"السحب العالي", t:"Lats · mid-back · biceps", ta:"اللاتس · وسط الضهر · البايسبس",
-    why:"The same pull as a pull-up, but you set the weight.",
-    whya:"نفس سحب العقلة، بس انت اللي بتحدد الوزن.",
-    cue:"Chest up, bar to the collarbone, let it rise for two seconds.",
-    cuea:"صدرك لفوق، البار لناحية الترقوة، وسيبه يطلع في ثانيتين.",
-    watch:"Leaning back and swinging.", watcha:"تترجع لورا وتستخدم وزن جسمك.",
-    clip:"lat-pulldown", shape:"l", vid:"lat pulldown proper form", sets:4, rest:120, main:true}),
-  E({n:"Seated Cable Row", ar:"السحب الأرضي بالكيبل", t:"Mid-back · lats · biceps", ta:"وسط الضهر · اللاتس · البايسبس",
-    why:"It balances all the pressing and holds your posture.",
-    whya:"بيوازن كل الدفع اللي في البرنامج وبيحافظ على وقفتك.",
-    cue:"Pull to your belly, squeeze the shoulder blades, arms long on the way out.",
-    cuea:"اسحب ناحية البطن، اضغط لوح الكتف، وسيب الذراعين يطولوا وانت راجع.",
-    watch:"Rocking the torso.", watcha:"تتحرك لورا وقدام بجسمك.",
-    clip:"seated-cable-row-45", shape:"p", vid:"seated cable row proper form", sets:3, rest:105, main:true}),
-  E({n:"Single-Arm Dumbbell Row", ar:"سحب دامبل بذراع واحدة", t:"Lats · mid-back · biceps", ta:"اللاتس · وسط الضهر · البايسبس",
-    why:"A longer range, and it evens out your sides.",
-    whya:"مدى أطول، وبيعدّل الفرق بين الناحيتين.",
-    cue:"Pull to your hip, elbow close to the body, lower slowly.",
-    cuea:"اسحب ناحية الحوض، الكوع جنب جسمك، وانزل بالراحة.",
-    watch:"Twisting the torso.", watcha:"تلف جسمك.",
-    clip:"single-arm-dumbbell-row-45", shape:"p", vid:"single arm dumbbell row form", sets:3, rest:90, main:false}),
-  E({n:"Face Pull", ar:"فيس بول", t:"Rear delts · mid-back · rotator cuff", ta:"الدلتا الخلفي · وسط الضهر · الكفة المدورة",
-    why:"The one pull that trains the rear delt, and it keeps the shoulders healthy against all the pressing.",
-    whya:"الحركة الوحيدة اللي بتشغّل الدلتا الخلفي، وبتخلي الكتف سليم مع كل الدفع اللي في البرنامج.",
-    cue:"Rope at face height, pull to the forehead and turn the hands out, elbows high.",
-    cuea:"الحبل في مستوى الوش، اسحب ناحية الجبهة ولف إيديك لبرة، والكوع عالي.",
-    watch:"Too much weight, rowing it to the chest instead of the face.", watcha:"وزن تقيل وبتحولها سحب للصدر.",
-    clip:null, shape:null, vid:"face pull cable form", sets:2, rest:60, main:false}),
   E({n:"Cable Curl", ar:"بايسبس كيبل", t:"Biceps", ta:"البايسبس",
     why:"The cable keeps tension at the bottom too.",
     whya:"الكيبل بيخلي العضلة مشدودة حتى في آخر الحركة.",
@@ -433,25 +385,25 @@ var DAYS = [
     cuea:"الكوع ثابت، اطلع لمستوى الكتف، وانزل في تلات ثواني.",
     watch:"Elbows swinging forward.", watcha:"الكوع بيتحرك لقدام.",
     clip:"cable-curl-45", shape:"p", vid:"cable curl biceps form", sets:3, rest:75, main:false}),
-  E({n:"Hammer Curl", ar:"هامر كيرل", t:"Biceps · forearms", ta:"البايسبس · الساعد",
-    why:"A neutral grip hits the arm from a new angle.",
-    whya:"المسكة المحايدة بتشغّل الذراع من زاوية مختلفة.",
-    cue:"Palms in, elbows still, lower slowly.",
-    cuea:"الكف لجوه، الكوع ثابت، وانزل بالراحة.",
-    watch:"Leaning back.", watcha:"تترجع لورا.",
-    clip:"hammer-curl-45", shape:"p", vid:"hammer curl form", sets:3, rest:75, main:false})
+  E({n:"Triceps Pushdown", ar:"دفع الترايسبس", t:"Triceps", ta:"الترايسبس",
+    why:"Direct arm work that the presses do not give you.",
+    whya:"شغل مباشر للذراع مش بتاخده من الدفع.",
+    cue:"Elbows at your sides, push down to straight arms.",
+    cuea:"الكوع جنب جسمك، ادفع لتحت لحد ما الذراعين يفردوا.",
+    watch:"Elbows drifting out.", watcha:"الكوع بيبعد عن جسمك.",
+    clip:null, shape:null, vid:"cable triceps pushdown form", sets:3, rest:75, main:false})
  ]
 },
 {
- id:"legs", en:"Legs", ar:"أرجل", focus:"Quads, hamstrings, glutes, calves", focusA:"فخذ أمامي وخلفي، مؤخرة، سمانة",
+ id:"la", en:"Lower A", ar:"سفلي أ", focus:"Quads, glutes, hamstrings, calves", focusA:"فخذ أمامي، مؤخرة، فخذ خلفي، سمانة",
  ex:[
-  E({n:"Goblet Squat", ar:"سكوات جوبلت", t:"Quads · glutes · core", ta:"الفخذ الأمامي · المؤخرة · الوسط",
-    why:"Holding the weight in front keeps you upright while you learn the squat.",
-    whya:"الوزن قدامك بيخليك مستقيم وانت بتتعلم السكوات.",
-    cue:"Elbows inside the knees, sit between the hips, stand tall.",
-    cuea:"الكوع جوه الركبة، اقعد بين الحوض، وقف عدل.",
-    watch:"Knees caving in.", watcha:"الركبة بتدخل لجوه.",
-    clip:"goblet-squat-45", shape:"p", vid:"goblet squat form", sets:4, rest:120, main:true}),
+  E({n:"Leg Press", ar:"دفع الأرجل", t:"Quads · glutes", ta:"الفخذ الأمامي · المؤخرة",
+    why:"Heavy leg work with the back supported.",
+    whya:"شغل تقيل للأرجل وضهرك مسنود.",
+    cue:"Knees to 90°, push through the whole foot, do not snap the knees straight.",
+    cuea:"الركبة لـ٩٠ درجة، ادفع بكل القدم، ومتفردش الركبة بعنف.",
+    watch:"Lower back curling off the pad.", watcha:"ضهرك السفلي بيتلوى عن المسند.",
+    clip:"leg-press", shape:"l", vid:"leg press proper form", sets:4, rest:120, main:true}),
   E({n:"Romanian Deadlift", ar:"الرفعة الرومانية", t:"Hamstrings · glutes · lower back", ta:"الفخذ الخلفي · المؤخرة · أسفل الضهر",
     why:"The best hinge for hamstrings and glutes.",
     whya:"أحسن حركة للفخذ الخلفي والمؤخرة.",
@@ -459,13 +411,6 @@ var DAYS = [
     cuea:"الحوض لورا، الوزن جنب الرجل، واقف عدل.",
     watch:"Rounding the back.", watcha:"ضهرك بيتقوس.",
     clip:"romanian-deadlift-45", shape:"p", vid:"romanian deadlift dumbbell form", sets:3, rest:120, main:true}),
-  E({n:"Leg Press", ar:"دفع الأرجل", t:"Quads · glutes", ta:"الفخذ الأمامي · المؤخرة",
-    why:"Heavy leg work with the back supported.",
-    whya:"شغل تقيل للأرجل وضهرك مسنود.",
-    cue:"Knees to 90°, push through the whole foot, do not snap the knees straight.",
-    cuea:"الركبة لـ٩٠ درجة، ادفع بكل القدم، ومتفردش الركبة بعنف.",
-    watch:"Lower back curling off the pad.", watcha:"ضهرك السفلي بيتلوى عن المسند.",
-    clip:"leg-press", shape:"l", vid:"leg press proper form", sets:3, rest:105, main:false}),
   E({n:"Leg Extension", ar:"فرد الأرجل", t:"Quads", ta:"الفخذ الأمامي",
     why:"Quads alone, with no load on the back.",
     whya:"الفخذ لوحده من غير حمل على الضهر.",
@@ -473,6 +418,13 @@ var DAYS = [
     cuea:"افرد لحد ما تقرب من الفرد، استنى ثانية، وانزل في تلات ثواني.",
     watch:"Kicking the weight up fast.", watcha:"الرفع بسرعة.",
     clip:"leg-extension-45", shape:"p", vid:"leg extension machine form", sets:3, rest:90, main:false}),
+  E({n:"Hip Thrust", ar:"دفع الحوض", t:"Glutes · hamstrings", ta:"المؤخرة · الفخذ الخلفي",
+    why:"Trains the glutes directly without loading the spine.",
+    whya:"بيشغّل المؤخرة مباشرة من غير حمل على العمود الفقري.",
+    cue:"Push through the heels until the hips are level, squeeze, lower.",
+    cuea:"ادفع بكعبك لحد ما الحوض يبقى في مستوى الكتف، اضغط، وانزل.",
+    watch:"Arching the back at the top.", watcha:"تتقوس لورا في الآخر.",
+    clip:"hip-thrust", shape:"l", vid:"hip thrust proper form", sets:3, rest:90, main:false}),
   E({n:"Standing Calf Raise", ar:"رفع السمانة واقف", t:"Calves", ta:"السمانة",
     why:"Calves need full range and slow reps.",
     whya:"السمانة عايزة مدى كامل وتكرار بطيء.",
@@ -490,7 +442,7 @@ var DAYS = [
  ]
 },
 {
- id:"upper", en:"Upper", ar:"علوي", focus:"Chest, back, shoulders, arms", focusA:"صدر، ضهر، كتف، ذراع",
+ id:"ub", en:"Upper B", ar:"علوي ب", focus:"Shoulders, back, chest, arms", focusA:"كتف، ضهر، صدر، ذراع",
  ex:[
   E({n:"Shoulder Press Machine", ar:"جهاز دفع الكتف", t:"Front and side delts · triceps", ta:"الكتف الأمامي والجانبي · الترايسبس",
     why:"Heavy overhead work without balance problems.",
@@ -499,20 +451,20 @@ var DAYS = [
     cuea:"المقابض عند الودن، ادفع من غير ما تتقوس، وانزل في ثانيتين.",
     watch:"Bouncing out of the bottom.", watcha:"ترتد من تحت.",
     clip:"shoulder-press-machine", shape:"l", vid:"shoulder press machine form", sets:3, rest:120, main:true}),
-  E({n:"Chest-Supported Row", ar:"سحب مسند", t:"Mid-back · lats · biceps", ta:"وسط الضهر · اللاتس · البايسبس",
-    why:"The pad takes the lower back out of it, so the back does the work and not the hips.",
-    whya:"المسند بيشيل الحمل عن الضهر السفلي، فبيشتغل الضهر مش الحوض.",
-    cue:"Chest on the pad, pull the handles to the ribs, squeeze the shoulder blades, arms long on the way out.",
-    cuea:"صدرك على المسند، اسحب المقابض لناحية الضلوع، اضغط لوح الكتف، وسيب الذراعين يطولوا وانت راجع.",
-    watch:"Lifting the chest off the pad to swing the weight.", watcha:"بترفع صدرك عن المسند عشان ترمي الوزن.",
-    clip:null, shape:null, vid:"chest supported row form", sets:3, rest:105, main:true}),
-  E({n:"Incline Dumbbell Press", ar:"بنش مائل بالدمبل", t:"Upper chest · front delts · triceps", ta:"الصدر العلوي · الكتف الأمامي · الترايسبس",
-    why:"The upper chest is the part the flat press leaves behind, and dumbbells let each side work evenly.",
-    whya:"الصدر العلوي هو اللي الدفع المستوي بيسيبه، والدمبل بيخلي كل ناحية تشتغل متساوية.",
-    cue:"Bench at 30 degrees, dumbbells at upper-chest level, press up and slightly together.",
-    cuea:"الكرسي على ٣٠ درجة، الدمبل عند مستوى أعلى الصدر، واطلع لفوق ولفوق شوية لجوه.",
-    watch:"Flaring the elbows out to 90 degrees.", watcha:"بتبعد الكوع لبرة لـ٩٠ درجة.",
-    clip:null, shape:null, vid:"incline dumbbell press form", sets:3, rest:105, main:false}),
+  E({n:"Single-Arm Dumbbell Row", ar:"سحب دامبل بذراع واحدة", t:"Lats · mid-back · biceps", ta:"اللاتس · وسط الضهر · البايسبس",
+    why:"A longer range, and it evens out your sides.",
+    whya:"مدى أطول، وبيعدّل الفرق بين الناحيتين.",
+    cue:"Pull to your hip, elbow close to the body, lower slowly.",
+    cuea:"اسحب ناحية الحوض، الكوع جنب جسمك، وانزل بالراحة.",
+    watch:"Twisting the torso.", watcha:"تلف جسمك.",
+    clip:"single-arm-dumbbell-row-45", shape:"p", vid:"single arm dumbbell row form", sets:3, rest:105, main:true}),
+  E({n:"Dumbbell Bench Press", ar:"بنش برس دامبل", t:"Chest · triceps · front delts", ta:"الصدر · الترايسبس · الكتف الأمامي",
+    why:"A deeper chest stretch than the machine gives you.",
+    whya:"مدى أعمق للصدر من الجهاز.",
+    cue:"Dumbbells level with the chest, press up and slightly in.",
+    cuea:"الدامبل في مستوى الصدر، واطلع لفوق ولفوق شوية لجوه.",
+    watch:"Dropping the weights too fast.", watcha:"النزول بسرعة.",
+    clip:null, shape:null, vid:"dumbbell bench press form", sets:3, rest:105, main:false}),
   E({n:"Lateral Raise", ar:"رفعة جانبية", t:"Side delts", ta:"الكتف الجانبي",
     why:"Side delts give the shoulders width, and presses miss them.",
     whya:"الكتف الجانبي هو اللي بيعرّض الكتف، والدفع مش بيوصله.",
@@ -520,52 +472,52 @@ var DAYS = [
     cuea:"اطلع بالكوع لمستوى الكتف، وانزل في تلات ثواني.",
     watch:"Swinging the weight with the hips.", watcha:"الرفع بالحوض.",
     clip:"lateral-raise-45", shape:"p", vid:"dumbbell lateral raise form", sets:3, rest:60, main:false}),
-  E({n:"Overhead Triceps Extension", ar:"ترايسبس فوق الراس", t:"Triceps", ta:"الترايسبس",
-    why:"The long head of the triceps only works with the arm overhead, which the pushdown cannot reach.",
-    whya:"الراس الطويلة من الترايسبس بتشتغل بس لما الذراع تبقى فوق الراس، ودفع الترايسبس مش بيوصلها.",
-    cue:"Elbows close to the head, lower behind the head until you feel the stretch, extend without moving the elbows.",
-    cuea:"الكوع جنب راسك، انزل ورا الراس لحد ما تحس بالشد، وافرد من غير ما الكوع يتحرك.",
-    watch:"Elbows drifting wide.", watcha:"الكوع بيبعد لبرة.",
-    clip:null, shape:null, vid:"overhead triceps extension rope form", sets:3, rest:75, main:false}),
   E({n:"Hammer Curl", ar:"هامر كيرل", t:"Biceps · forearms", ta:"البايسبس · الساعد",
     why:"A neutral grip hits the arm from a new angle.",
     whya:"المسكة المحايدة بتشغّل الذراع من زاوية مختلفة.",
     cue:"Palms in, elbows still, lower slowly.",
     cuea:"الكف لجوه، الكوع ثابت، وانزل بالراحة.",
     watch:"Leaning back.", watcha:"تترجع لورا.",
-    clip:"hammer-curl-45", shape:"p", vid:"hammer curl form", sets:2, rest:75, main:false})
+    clip:"hammer-curl-45", shape:"p", vid:"hammer curl form", sets:3, rest:75, main:false}),
+  E({n:"Push-Up", ar:"ضغط", t:"Chest · triceps · core", ta:"الصدر · الترايسبس · الوسط",
+    why:"Pressing and trunk work in one, with no equipment.",
+    whya:"دفع وشغل وسط في نفس الوقت، من غير أدوات.",
+    cue:"Body in one line, chest to a fist off the floor.",
+    cuea:"جسمك خط واحد، صدرك ينزل لحد قبضة من الأرض.",
+    watch:"Hips sagging.", watcha:"الحوض بينزل.",
+    clip:"push-up-45", shape:"p", vid:"push up proper form", sets:2, rest:60, main:false})
  ]
 },
 {
- id:"lower", en:"Lower", ar:"سفلي", focus:"Glutes, hamstrings, quads, calves", focusA:"مؤخرة، فخذ خلفي وأمامي، سمانة",
+ id:"lb", en:"Lower B", ar:"سفلي ب", focus:"Quads, glutes, hamstrings, calves", focusA:"فخذ أمامي، مؤخرة، فخذ خلفي، سمانة",
  ex:[
-  E({n:"Hip Thrust", ar:"دفع الحوض", t:"Glutes · hamstrings", ta:"المؤخرة · الفخذ الخلفي",
-    why:"Trains the glutes directly without loading the spine.",
-    whya:"بيشغّل المؤخرة مباشرة من غير حمل على العمود الفقري.",
-    cue:"Push through the heels until the hips are level, squeeze, lower.",
-    cuea:"ادفع بكعبك لحد ما الحوض يبقى في مستوى الكتف، اضغط، وانزل.",
-    watch:"Arching the back at the top.", watcha:"تتقوس لورا في الآخر.",
-    clip:"hip-thrust", shape:"l", vid:"hip thrust proper form", sets:4, rest:120, main:true}),
+  E({n:"Goblet Squat", ar:"سكوات جوبلت", t:"Quads · glutes · core", ta:"الفخذ الأمامي · المؤخرة · الوسط",
+    why:"Holding the weight in front keeps you upright while you learn the squat.",
+    whya:"الوزن قدامك بيخليك مستقيم وانت بتتعلم السكوات.",
+    cue:"Elbows inside the knees, sit between the hips, stand tall.",
+    cuea:"الكوع جوه الركبة، اقعد بين الحوض، وقف عدل.",
+    watch:"Knees caving in.", watcha:"الركبة بتدخل لجوه.",
+    clip:"goblet-squat-45", shape:"p", vid:"goblet squat form", sets:3, rest:105, main:true}),
   E({n:"Leg Press", ar:"دفع الأرجل", t:"Quads · glutes", ta:"الفخذ الأمامي · المؤخرة",
-    why:"Heavy leg work with the back supported.",
-    whya:"شغل تقيل للأرجل وضهرك مسنود.",
-    cue:"Knees to 90°, push through the whole foot, do not snap the knees straight.",
-    cuea:"الركبة لـ٩٠ درجة، ادفع بكل القدم، ومتفردش الركبة بعنف.",
+    why:"A second heavy dose for the legs each week.",
+    whya:"جرعة تقيلة تانية للأرجل كل أسبوع.",
+    cue:"Knees to 90°, push through the whole foot, no slamming.",
+    cuea:"الركبة لـ٩٠ درجة، ادفع بكل القدم، ومن غير عنف.",
     watch:"Lower back curling off the pad.", watcha:"ضهرك السفلي بيتلوى عن المسند.",
-    clip:"leg-press", shape:"l", vid:"leg press proper form", sets:3, rest:105, main:true}),
-  E({n:"Lying Leg Curl", ar:"خلفي فخذ نايم", t:"Hamstrings", ta:"الفخذ الخلفي",
-    why:"The hamstring bends the knee as well as extending the hip, and this is the knee part on its own.",
-    whya:"الفخذ الخلفي بيثني الركبة غير إنه بيمد الحوض، ودي حركة الركبة لوحدها.",
-    cue:"Hips down on the pad, curl the heels to the glutes, three seconds down.",
-    cuea:"الحوض ملزوق في المسند، اسحب الكعب ناحية المؤخرة، وانزل في تلات ثواني.",
-    watch:"Hips lifting off the pad.", watcha:"الحوض بيرتفع عن المسند.",
-    clip:null, shape:null, vid:"lying leg curl form", sets:3, rest:90, main:false}),
+    clip:"leg-press", shape:"l", vid:"leg press proper form", sets:3, rest:120, main:false}),
+  E({n:"Hip Thrust", ar:"دفع الحوض", t:"Glutes · hamstrings", ta:"المؤخرة · الفخذ الخلفي",
+    why:"The glutes drive your hips; this trains them straight.",
+    whya:"المؤخرة هي محرك الحوض، والحركة دي بتشغّلها مباشرة.",
+    cue:"Hips level with the shoulders at the top, squeeze, lower.",
+    cuea:"الحوض في مستوى الكتف في الآخر، اضغط، وانزل.",
+    watch:"Overextending the back.", watcha:"تتقوس لورا بزيادة.",
+    clip:"hip-thrust", shape:"l", vid:"hip thrust proper form", sets:3, rest:90, main:false}),
   E({n:"Leg Extension", ar:"فرد الأرجل", t:"Quads", ta:"الفخذ الأمامي",
-    why:"Quads alone, with no load on the back.",
-    whya:"الفخذ لوحده من غير حمل على الضهر.",
-    cue:"Extend almost straight, hold a second, three seconds down.",
-    cuea:"افرد لحد ما تقرب من الفرد، استنى ثانية، وانزل في تلات ثواني.",
-    watch:"Kicking the weight up fast.", watcha:"الرفع بسرعة.",
+    why:"Finishes the quads without touching your lower back.",
+    whya:"بيكمّل شغل الفخذ من غير ما يلمس ضهرك السفلي.",
+    cue:"Extend almost straight, hold, three seconds down.",
+    cuea:"افرد لحد ما تقرب من الفرد، استنى، وانزل في تلات ثواني.",
+    watch:"Letting the weight drop.", watcha:"تسيب الوزن ينزل لوحده.",
     clip:"leg-extension-45", shape:"p", vid:"leg extension machine form", sets:3, rest:90, main:false}),
   E({n:"Seated Calf Raise", ar:"رفع السمانة قاعد", t:"Calves", ta:"السمانة",
     why:"A bent knee trains the calf from a different angle than standing.",
@@ -609,7 +561,6 @@ var S = {wk:null, day:null, sets:{}, w:{}, rt:{}, done:{}};
 try { var raw = localStorage.getItem(KEY); if (raw) { var p = JSON.parse(raw); if (p && p.sets) S = p; } } catch(e){}
 if (!(S.wk >= 1 && S.wk <= 12)) S.wk = null;
 if (!S.day) S.day = null;
-if (S.day && !DAYS.some(function(d){ return d.id === S.day; })) S.day = null;
 if (!S.sets) S.sets = {}; if (!S.w) S.w = {}; if (!S.rt) S.rt = {}; if (!S.done) S.done = {};
 function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){} }
 
@@ -662,7 +613,7 @@ function renderWeeks(){
       el.type = "button";
       el.className = "wchip" + (S.wk === w ? " on" : "") + (done ? " done" : "");
       el.innerHTML = '<b>Week ' + w + '</b><i>أسبوع ' + arNum(w) + '</i>'
-        + '<small>effort ' + BLOCKS[b].effort + '/10' + (done ? ' · ' + done + '/5 done' : '') + '</small>';
+        + '<small>effort ' + BLOCKS[b].effort + '/10' + (done ? ' · ' + done + '/4 done' : '') + '</small>';
       el.addEventListener("click", function(){ S.wk = w; S.day = null; save(); renderAll(); toTracker(); });
       weeksEl.appendChild(el);
     })(wk);
@@ -887,10 +838,10 @@ function renderStats(){
   var keys = Object.keys(S.done || {});
   var el1 = $("statSessions"), el2 = $("statWeek"), el3 = $("statLast");
   if (!el1) return;
-  el1.innerHTML = keys.length + '<small>/60</small>';
+  el1.innerHTML = keys.length + '<small>/48</small>';
   var wk = 0;
   keys.forEach(function(k){ if (k.indexOf("w" + S.wk + "|") === 0) wk++; });
-  el2.innerHTML = wk + '<small>/5</small>';
+  el2.innerHTML = wk + '<small>/4</small>';
   var dates = keys.map(function(k){ return S.done[k]; }).sort(function(a,b){ return a-b; });
   el3.textContent = dates.length ? new Date(dates[dates.length-1]).toLocaleDateString(undefined,{month:"short",day:"numeric"}) : "\u2014";
 }
@@ -910,6 +861,6 @@ renderAll();
 </script>
 <script src="report.js"></script>
 
-<style id="ms-ex-stills3">.ms-figs3{display:flex!important;gap:8px!important;width:100%!important;align-items:flex-start!important}.ms-figs3 figure{margin:0!important;flex:1 1 0!important;min-width:0!important}.ms-figs3 img{width:100%!important;height:auto!important;max-height:230px!important;object-fit:contain!important;display:block!important;filter:none!important;border:1px solid rgba(226,192,138,.16)!important;border-radius:10px!important;padding:6px!important;box-sizing:border-box!important}.ms-figs3 figcaption{font-size:9px!important;letter-spacing:.1em!important;text-transform:uppercase!important;color:#8b9691!important;text-align:center!important;margin-top:5px!important}</style><script id="ms-ex-stills3-js">(function(){var M={"triceps pushdown":["tricep-pushdown",1,3],"plank":["plank",1,3],"dumbbell bench press":["dumbbell-bench-press",1,3],"dead bug":["dead-bug",1,3],"face pull":["face-pull",1,3],"chest supported row":["chest-supported-row",1,3],"incline dumbbell press":["incline-dumbbell-press",1,3],"overhead triceps extension":["overhead-tricep-extension",1,3],"lying leg curl":["lying-leg-curl",1,3]};function key(t){return (t||"").toLowerCase().replace(/[^a-z0-9\- ]/g," ").replace(/\s+/g," ").trim();}function build(e,name){var w=document.createElement("div");w.className="ms-figs3";[["Start",e[1]],["End",e[2]]].forEach(function(p){var f=document.createElement("figure");var im=document.createElement("img");im.src="ex-"+e[0]+"-"+p[1]+".svg";im.alt=name+" "+p[0];var c=document.createElement("figcaption");c.textContent=p[0];f.appendChild(im);f.appendChild(c);w.appendChild(f);});return w;}function fix(){document.querySelectorAll(".ex").forEach(function(ex){if(ex.getAttribute("data-ms"))return;var main=ex.querySelector(".ex-main");if(!main)return;var name=(main.innerText||"").split("\n")[0].trim();var media=ex.querySelector(".ex-media");var link=ex.querySelector("a.vid");if(link)link.remove();ex.setAttribute("data-ms","1");if(ex.querySelector("video")||!media)return;var e=M[key(name)];if(!e)return;media.insertBefore(build(e,name),media.firstChild);});}new MutationObserver(fix).observe(document.documentElement,{childList:true,subtree:true});document.addEventListener("DOMContentLoaded",fix);setTimeout(fix,400);setTimeout(fix,1400);})();</script>
+<style id="ms-ex-stills3">.ms-figs3{display:flex!important;gap:8px!important;width:100%!important;align-items:flex-start!important}.ms-figs3 figure{margin:0!important;flex:1 1 0!important;min-width:0!important}.ms-figs3 img{width:100%!important;height:auto!important;max-height:230px!important;object-fit:contain!important;display:block!important;filter:none!important;border:1px solid rgba(226,192,138,.16)!important;border-radius:10px!important;padding:6px!important;box-sizing:border-box!important}.ms-figs3 figcaption{font-size:9px!important;letter-spacing:.1em!important;text-transform:uppercase!important;color:#8b9691!important;text-align:center!important;margin-top:5px!important}</style><script id="ms-ex-stills3-js">(function(){var M={"triceps pushdown":["tricep-pushdown",1,3],"plank":["plank",1,3],"dumbbell bench press":["dumbbell-bench-press",1,3],"dead bug":["dead-bug",1,3]};function key(t){return (t||"").toLowerCase().replace(/[^a-z0-9\- ]/g," ").replace(/\s+/g," ").trim();}function build(e,name){var w=document.createElement("div");w.className="ms-figs3";[["Start",e[1]],["End",e[2]]].forEach(function(p){var f=document.createElement("figure");var im=document.createElement("img");im.src="ex-"+e[0]+"-"+p[1]+".svg";im.alt=name+" "+p[0];var c=document.createElement("figcaption");c.textContent=p[0];f.appendChild(im);f.appendChild(c);w.appendChild(f);});return w;}function fix(){document.querySelectorAll(".ex").forEach(function(ex){if(ex.getAttribute("data-ms"))return;var main=ex.querySelector(".ex-main");if(!main)return;var name=(main.innerText||"").split("\n")[0].trim();var media=ex.querySelector(".ex-media");var link=ex.querySelector("a.vid");if(link)link.remove();ex.setAttribute("data-ms","1");if(ex.querySelector("video")||!media)return;var e=M[key(name)];if(!e)return;media.insertBefore(build(e,name),media.firstChild);});}new MutationObserver(fix).observe(document.documentElement,{childList:true,subtree:true});document.addEventListener("DOMContentLoaded",fix);setTimeout(fix,400);setTimeout(fix,1400);})();</script>
 </body>
 </html>
