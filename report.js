@@ -9,7 +9,7 @@
   if (path.charAt(path.length - 1) !== '/') path += '/';
   if (path !== '/abdelhamed-program/') return;
 
-  var DAY_NAMES = { ua: 'Upper A', la: 'Lower A', ub: 'Upper B', lb: 'Lower B' };
+  var DAY_NAMES = { push: 'Push', pull: 'Pull', legs: 'Legs', upper: 'Upper', lower: 'Lower' };
 
   function dayKey(d) {
     var x = d || new Date();
