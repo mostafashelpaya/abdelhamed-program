@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#100e0b">
+<meta name="color-scheme" content="dark">
+<title>Abdelhamed's Training Program — Coach Mostafa Shelpaya</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23100e0b'/%3E%3Cpath d='M9 16.5l5 5 9-10' stroke='%23c2a97f' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#100e0b; --bg2:#14110d; --card:#16130f; --card2:#1c1813;
+  --line:rgba(226,192,138,.13); --line2:rgba(226,192,138,.24);
+  --tx:#f2ece1; --tx2:#c9bfb0; --tx3:#a2968a;
+  --ac:#c2a97f; --ac2:#b09363; --gold:#e7d3ae;
+  --rad:16px; --rad2:12px;
+}
+html,body{margin:0;padding:0}
+body{
+  background:
+    radial-gradient(1100px 520px at 50% -10%, rgba(194,169,127,.10), transparent 60%),
+    radial-gradient(700px 420px at 100% 0%, rgba(231,211,174,.05), transparent 55%),
+    var(--bg);
+  color:var(--tx);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans Arabic",sans-serif;
+  -webkit-font-smoothing:antialiased; line-height:1.55; font-size:16px;
+  min-height:100vh;
+}
+.ar{display:block;direction:rtl;text-align:right;font-family:"Noto Sans Arabic","Segoe UI",Tahoma,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:26px 18px 130px}
+a{color:inherit}
+
+/* header */
+.brand{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--tx3);font-weight:600}
+.brand .dot{color:var(--ac)}
+h1{font-size:clamp(26px,5vw,37px);line-height:1.14;margin:10px 0 0;letter-spacing:-.02em;font-weight:650}
+h1 .ar{font-size:clamp(17px,2.8vw,20px);color:var(--tx2);font-weight:500;margin-top:8px;letter-spacing:0}
+.sub{color:var(--tx2);font-size:15px;margin:12px 0 0}
+.sub .ar{color:var(--tx3);font-size:14.5px;margin-top:4px}
+
+/* section blocks */
+.sec{margin-top:30px}
+.sec-h{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--ac);font-weight:600;margin:0 0 3px}
+.sec-h .ar{display:inline;direction:rtl;font-size:13px;letter-spacing:0;text-transform:none;color:var(--tx3);margin-right:6px}
+.sec p{margin:8px 0 0;font-size:16px;color:var(--tx2)}
+.sec p.ar{font-size:15px;color:var(--tx3);margin-top:5px;line-height:1.7}
+
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}
+@media(min-width:700px){.facts{grid-template-columns:repeat(4,1fr)}}
+.fact{border:1px solid var(--line);border-radius:var(--rad2);background:var(--card);padding:12px 13px}
+.fact b{display:block;font-size:16px;color:var(--tx);font-weight:600;line-height:1.3}
+.fact span{display:block;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--tx3);margin-bottom:5px;font-weight:600}
+.fact i{font-style:normal;display:block;font-size:13.5px;color:var(--tx3);margin-top:2px;direction:rtl;text-align:right}
+
+.week{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}
+@media(min-width:700px){.week{grid-template-columns:repeat(4,1fr)}}
+.wday{border:1px solid var(--line);border-radius:var(--rad2);background:var(--card);padding:12px 13px}
+.wday span{font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--ac);font-weight:600}
+.wday b{display:block;font-size:15.5px;margin-top:4px}
+.wday i{font-style:normal;display:block;font-size:13px;color:var(--tx3);margin-top:2px;direction:rtl;text-align:right}
+
+table.blocks{width:100%;border-collapse:collapse;margin-top:14px;font-size:14.5px}
+table.blocks th,table.blocks td{border:1px solid var(--line);padding:10px 11px;text-align:left;vertical-align:top}
+table.blocks th{background:rgba(194,169,127,.07);color:var(--gold);font-weight:600;font-size:13px}
+table.blocks td{color:var(--tx2)}
+table.blocks td b{color:var(--tx);font-weight:600}
+
+/* tracker */
+.tracker{margin-top:34px;border-top:1px solid var(--line);padding-top:24px}
+.blocks-row{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;padding:2px 0 12px}
+@media(min-width:700px){.blocks-row{grid-template-columns:repeat(4,1fr)}}
+.bchip{
+  flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--tx2);
+  border-radius:11px;padding:9px 13px;font-size:13.5px;cursor:pointer;font-weight:550;font-family:inherit;
+  transition:border-color .18s,background .18s,color .18s
+}
+.bchip small{display:block;font-size:10px;color:var(--tx3);font-weight:600;letter-spacing:.08em}
+.bchip.on{background:linear-gradient(180deg,rgba(194,169,127,.18),rgba(194,169,127,.06));border-color:rgba(194,169,127,.55);color:var(--tx)}
+.bchip.on small{color:var(--ac)}
+
+.tabs{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:4px 0 20px}
+@media(min-width:700px){.tabs{grid-template-columns:repeat(4,1fr)}}
+.tab{border:1px solid var(--line);background:var(--card);border-radius:var(--rad2);padding:12px 13px;cursor:pointer;text-align:left;color:var(--tx2);font-family:inherit;transition:border-color .18s,background .18s}
+.tab:hover{border-color:var(--line2)}
+.tab .d{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--tx3);font-weight:600}
+.tab b{display:block;font-size:15.5px;margin-top:3px;color:var(--tx);font-weight:600}
+.tab i{font-style:normal;display:block;font-size:12.5px;color:var(--tx3);margin-top:1px;direction:rtl;text-align:right}
+.tab.on{border-color:rgba(194,169,127,.55);background:rgba(194,169,127,.09)}
+.tab.done{border-color:rgba(194,169,127,.4)}
+
+.dhead{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:0 0 14px;flex-wrap:wrap}
+.dhead h3{margin:0;font-size:20px;font-weight:600}
+.dhead h3 .ar{font-size:14px;color:var(--tx3);font-weight:400;margin-top:3px}
+.dhead .meta{font-size:12.5px;color:var(--tx3);letter-spacing:.04em}
+
+/* exercise card */
+.ex{border:1px solid var(--line);border-radius:var(--rad);background:var(--card);padding:16px 16px 18px;margin-bottom:14px}
+.ex.done{border-color:rgba(194,169,127,.45);background:#141110}
+.ex-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.chip{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--tx3);border:1px solid var(--line);border-radius:999px;padding:5px 10px;background:rgba(255,255,255,.02)}
+.chip.on{color:var(--gold);border-color:var(--line2);background:rgba(194,169,127,.10)}
+
+.demo{position:relative;margin:0;width:100%;border-radius:14px;overflow:hidden;border:1px solid var(--line2);background:#000;line-height:0}
+.demo video{display:block;width:100%;height:auto;object-fit:cover}
+.demo.p{max-width:280px}
+.demo.p video{aspect-ratio:4/5}
+.demo.l{max-width:430px}
+.demo.l video{aspect-ratio:16/9}
+.demo .tag{position:absolute;left:10px;bottom:10px;line-height:1.2;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#f4ead9;background:rgba(12,10,8,.72);border:1px solid rgba(226,192,138,.28);border-radius:999px;padding:5px 10px;backdrop-filter:blur(6px)}
+.demo .pause{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;cursor:pointer}
+.demo .pause svg{opacity:0;transition:opacity .2s;margin:auto}
+.demo.paused .pause svg{opacity:1}
+
+/* video link right under the demo */
+.vid{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;max-width:430px;margin:9px 0 16px;
+  border:1px solid var(--line2);border-radius:11px;padding:11px 14px;font-size:14.5px;color:var(--gold);
+  background:rgba(194,169,127,.07);text-decoration:none}
+.vid:active{background:rgba(194,169,127,.13)}
+.vid .ar{display:inline;direction:rtl;font-size:13.5px;color:var(--tx3)}
+.demo.p + .vid{max-width:280px}
+
+.ex-body{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:760px){.ex-body{grid-template-columns:auto 1fr;align-items:start;gap:24px}}
+.ex-media{min-width:0}
+.ex h2{font-size:21px;line-height:1.22;margin:0 0 3px;font-weight:600;letter-spacing:-.01em}
+.ex h2 .ar{font-size:15px;color:var(--tx3);font-weight:400;margin-top:4px}
+.target{font-size:14px;color:var(--ac);margin:0 0 2px}
+.target .ar{font-size:13.5px;color:var(--tx3);margin-top:2px}
+
+.why{margin:14px 0 0;padding:12px 14px;border-left:2px solid var(--ac2);background:rgba(194,169,127,.055);border-radius:0 10px 10px 0}
+.why .k{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--tx3);font-weight:600}
+.why p{margin:6px 0 0;font-size:15.5px;color:var(--tx2)}
+.why p.ar{font-size:14.5px;color:var(--tx3);margin-top:5px;line-height:1.7}
+
+.cue{margin:13px 0 0;font-size:15.5px;color:var(--tx2)}
+.cue .k{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--tx3);font-weight:600;display:block;margin-bottom:5px}
+.cue .ar{font-size:14.5px;color:var(--tx3);margin-top:4px;line-height:1.7}
+.warn{margin:11px 0 0;font-size:14.5px;color:#d9b98d}
+.warn b{color:#e9c79a;font-weight:600}
+.warn .ar{font-size:14px;color:#b79b78;margin-top:3px}
+
+.sets{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+.set{display:grid;grid-template-columns:54px minmax(80px,170px) 76px 44px;gap:9px;align-items:center;border:1px solid var(--line);border-radius:var(--rad2);background:var(--card2);padding:9px 10px}
+.set .n{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--tx3);font-weight:600}
+.set .n b{display:block;font-size:14.5px;color:var(--tx);letter-spacing:0;margin-top:1px}
+.set input{width:100%;min-height:44px;background:#0d0b09;border:1px solid var(--line2);border-radius:9px;color:var(--tx);text-align:center;font-size:16px;font-variant-numeric:tabular-nums;font-family:inherit}
+.set input::placeholder{color:#6d6459}
+.set .rp{font-size:13px;color:var(--tx3);text-align:center;white-space:nowrap}
+.set .ok{width:42px;height:42px;border-radius:50%;border:1px solid var(--line2);background:transparent;color:var(--tx3);cursor:pointer;display:grid;place-items:center;transition:.18s}
+.set .ok svg{width:17px;height:17px}
+.set.on{border-color:rgba(194,169,127,.5);background:rgba(194,169,127,.08)}
+.set.on .ok{background:var(--ac);border-color:var(--ac);color:#14100b}
+.set.on .n b{color:var(--gold)}
+.hint{margin:12px 0 0;font-size:13px;color:#8b8075;line-height:1.5}
+.hint .ar{font-size:13px;margin-top:2px}
+
+/* sticky bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(14,12,9,.94);backdrop-filter:blur(14px);border-top:1px solid var(--line2);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+.bar-in{max-width:900px;margin:0 auto;display:flex;align-items:center;gap:10px}
+.bar .prog{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--tx3);flex:1}
+.bar .prog b{color:var(--gold);font-size:15px;font-weight:600}
+.bar button{min-height:44px;border-radius:11px;border:1px solid var(--line2);background:rgba(255,255,255,.04);color:var(--tx2);font-size:13.5px;font-family:inherit;padding:0 14px;cursor:pointer}
+.bar button.solid{background:var(--gold);border-color:var(--gold);color:#14100b;font-weight:650}
+
+/* rest board */
+.rt{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:22px;background:rgba(8,7,5,.93);backdrop-filter:blur(16px)}
+.rt[hidden]{display:none}
+.rt .in{width:100%;max-width:330px;text-align:center}
+.rt .lbl{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--ac)}
+.rt .digits{font-size:78px;line-height:1;margin:18px 0 4px;font-variant-numeric:tabular-nums;letter-spacing:-.02em;font-weight:600;color:var(--gold)}
+.rt .dash{display:flex;gap:4px;justify-content:center;margin:20px 0 6px}
+.rt .dash i{width:6px;height:20px;border-radius:2px;background:rgba(226,192,138,.18);transition:background .3s}
+.rt .dash i.lit{background:var(--gold)}
+.rt .sub{font-size:13px;color:var(--tx3);margin:6px 0 24px}
+.rt .btns{display:flex;gap:10px}
+.rt .btns button{flex:1;min-height:52px;border-radius:12px;border:1px solid var(--line2);background:rgba(255,255,255,.04);color:var(--tx2);font-size:14px;font-family:inherit;cursor:pointer}
+.rt .btns button.main{background:var(--gold);border-color:var(--gold);color:#14100b;font-weight:650}
+.rt .btns button .ar{font-size:12px;margin-top:2px;color:inherit;opacity:.8}
+
+footer{margin-top:30px;text-align:center;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#6d6459}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="brand">Coach Mostafa Shelpaya</div>
+  <h1>Abdelhamed's Training Program
+    <span class="ar">برنامج عبد الحميد</span>
+  </h1>
+  <p class="sub">General fitness · 4 days a week · 12 weeks
+    <span class="ar">لياقة عامة · ٤ أيام في الأسبوع · ١٢ أسبوع</span>
+  </p>
+
+  <div class="sec">
+    <div class="sec-h">The plan <span class="ar">الخطة</span></div>
+    <div class="facts">
+      <div class="fact"><span>Split</span><b>Upper / Lower</b><i>علوي / سفلي</i></div>
+      <div class="fact"><span>Sessions</span><b>4 a week</b><i>٤ في الأسبوع</i></div>
+      <div class="fact"><span>Session</span><b>55–65 min</b><i>٥٥–٦٥ دقيقة</i></div>
+      <div class="fact"><span>Equipment</span><b>Machines + DB</b><i>أجهزة ودامبل وكابل</i></div>
+    </div>
+    <p>Every muscle is trained twice a week. Pick any four of your days, one rest day between lower and upper.
+      <span class="ar">كل مجموعة عضلية بتشتغل مرتين في الأسبوع. اختار أي ٤ أيام، ويوم راحة بين السفلي والعلوي.</span>
+    </p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h">The week <span class="ar">الأسبوع</span></div>
+    <div class="week">
+      <div class="wday"><span>Day 1</span><b>Upper A</b><i>علوي أ</i></div>
+      <div class="wday"><span>Day 2</span><b>Lower A</b><i>سفلي أ</i></div>
+      <div class="wday"><span>Day 3</span><b>Upper B</b><i>علوي ب</i></div>
+      <div class="wday"><span>Day 4</span><b>Lower B</b><i>سفلي ب</i></div>
+    </div>
+    <p>Optional on two off days: 20–30 minutes of easy walking or cycling.
+      <span class="ar">اختياري في يومين راحة: ٢٠–٣٠ دقيقة مشي أو دراجة بالراحة.</span>
+    </p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h">Before every session <span class="ar">قبل كل جلسة</span></div>
+    <p>5 minutes of easy cardio, then two ramp-up sets on the first exercise: half the weight for 12, then three quarters for 6.
+      <span class="ar">٥ دقايق كارديو خفيف، وبعدها سِتين تسخين على أول تمرين: نص الوزن ١٢ مرة، وبعدها تلات أرباع الوزن ٦ مرات.</span>
+    </p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h">Twelve weeks <span class="ar">١٢ أسبوع</span></div>
+    <table class="blocks">
+      <tr><th>Weeks</th><th>Sets</th><th>Effort</th><th>What changes</th></tr>
+      <tr><td><b>1–4</b></td><td>3 per exercise</td><td>6–7 / 10</td><td>Learn the machines, log every weight</td></tr>
+      <tr><td><b>5–8</b></td><td>+1 on the big lifts</td><td>7–8 / 10</td><td>Same reps, more weight</td></tr>
+      <tr><td><b>9–11</b></td><td>Same as 5–8</td><td>8–9 / 10</td><td>Last set close to failure</td></tr>
+      <tr><td><b>12</b></td><td>Half</td><td>5–6 / 10</td><td>Deload, then start again heavier</td></tr>
+    </table>
+    <p>When you hit the top of the rep range on every set with clean form, add 2.5 kg on upper body and 5 kg on legs.
+      <span class="ar">لما توصل آخر التكرارات في كل السِتات بشكل نضيف، زوّد ٢.٥ كجم في النص العلوي و٥ كجم في الأرجل.</span>
+    </p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h">Food, in short <span class="ar">الأكل باختصار</span></div>
+    <p>Protein at every meal — about 1.6 g per kilo of bodyweight a day — vegetables twice a day, and water through the session. Sleep 7–8 hours; that is where the training turns into progress.
+      <span class="ar">بروتين في كل وجبة، حوالي ١.٦ جرام لكل كيلو من وزنك في اليوم، وخضار مرتين في اليوم، وماية طول التمرين. نوم ٧–٨ ساعات، وهو اللي بيحوّل التمرين لنتيجة.</span>
+    </p>
+  </div>
+
+  <div class="tracker" id="tracker">
+    <div class="sec-h">Your sessions <span class="ar">جلساتك</span></div>
+    <div class="blocks-row" id="blocks"></div>
+    <div class="tabs" id="tabs"></div>
+    <div class="dhead">
+      <h3 id="dtitle">Upper A <span class="ar">علوي أ</span></h3>
+      <div class="meta" id="dmeta"></div>
+    </div>
+    <div id="exlist"></div>
+  </div>
+
+  <footer>Coach Mostafa Shelpaya</footer>
+</div>
+
+<div class="bar">
+  <div class="bar-in">
+    <div class="prog">Sets today <b id="cnt">0</b></div>
+    <button type="button" id="reset">Reset day</button>
+    <button type="button" class="solid" id="finish">Finish session</button>
+  </div>
+</div>
+
+<div class="rt" id="rt" hidden>
+  <div class="in">
+    <div class="lbl">Rest · راحة</div>
+    <div class="digits" id="digits">2:00</div>
+    <div class="dash" id="dash"></div>
+    <div class="sub">Next set when this ends<span class="ar">السِت اللي بعده لما الوقت يخلص</span></div>
+    <div class="btns">
+      <button type="button" id="plus">+15s<span class="ar">+١٥ ثانية</span></button>
+      <button type="button" class="main" id="pz">Pause<span class="ar">إيقاف</span></button>
+      <button type="button" id="skip">Skip<span class="ar">تخطي</span></button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+"use strict";
+
+var KEY = "ms_abdelhamed_prog_v1";
+var CLIPBASE = "https://mostafashelpaya.github.io/coaching/clip-";
+var CLIPBASE2 = "https://mostafashelpaya.github.io/mahmoud-program/clip-";
+
+var BLOCKS = [
+  {k:"b1", en:"Weeks 1–4",  ar:"١–٤",   effort:"6–7"},
+  {k:"b2", en:"Weeks 5–8",  ar:"٥–٨",   effort:"7–8"},
+  {k:"b3", en:"Weeks 9–11", ar:"٩–١١",  effort:"8–9"},
+  {k:"b4", en:"Week 12",    ar:"١٢",    effort:"5–6"}
+];
+
+function E(o){ return o; }
+
+var DAYS = [
+{
+ id:"ua", en:"Upper A", ar:"علوي أ", focus:"Chest, back, shoulders, arms", focusA:"صدر، ضهر، كتف، ذراع",
+ ex:[
+  E({n:"Chest Press Machine", ar:"جهاز دفع الصدر", t:"Chest · triceps · front delts", ta:"الصدر · الترايسبس · الكتف الأمامي",
+    why:"The machine sets the path, so you can push hard with no spotter.",
+    whya:"الجهاز بيحدد المسار، فتقدر تدفع بقوة من غير مساعد.",
+    cue:"Handles at mid-chest, push to almost straight arms, two seconds back.",
+    cuea:"المقابض في مستوى نص الصدر، ادفع لحد ما الذراعين يقربوا من الفرد، وارجع في ثانيتين.",
+    watch:"Half reps at the top.", watcha:"نُص عدّة في الآخر.",
+    clip:"chest-press-machine", shape:"l", vid:"chest press machine proper form", sets:3, rest:120, main:true}),
+  E({n:"Lat Pulldown", ar:"السحب العالي", t:"Lats · mid-back · biceps", ta:"اللاتس · وسط الضهر · البايسبس",
+    why:"The same pull as a pull-up, but you set the weight.",
+    whya:"نفس سحب العقلة، بس انت اللي بتحدد الوزن.",
+    cue:"Chest up, bar to the collarbone, let it rise for two seconds.",
+    cuea:"صدرك لفوق، البار لناحية الترقوة، وسيبه يطلع في ثانيتين.",
+    watch:"Leaning back and swinging.", watcha:"تترجع لورا وتستخدم وزن جسمك.",
+    clip:"lat-pulldown", shape:"l", vid:"lat pulldown proper form", sets:3, rest:105, main:true}),
+  E({n:"Seated Cable Row", ar:"السحب الأرضي بالكيبل", t:"Mid-back · lats · biceps", ta:"وسط الضهر · اللاتس · البايسبس",
+    why:"It balances all the pressing and holds your posture.",
+    whya:"بيوازن كل الدفع اللي في البرنامج وبيحافظ على وقفتك.",
+    cue:"Pull to your belly, squeeze the shoulder blades, arms long on the way out.",
+    cuea:"اسحب ناحية البطن، اضغط لوح الكتف، وسيب الذراعين يطولوا وانت راجع.",
+    watch:"Rocking the torso.", watcha:"تتحرك لورا وقدام بجسمك.",
+    clip:"seated-cable-row-45", shape:"p", vid:"seated cable row proper form", sets:3, rest:105, main:false}),
+  E({n:"Dumbbell Shoulder Press", ar:"دفع الكتف بالدامبل", t:"Front and side delts · triceps", ta:"الكتف الأمامي والجانبي · الترايسبس",
+    why:"Each side works alone, which keeps the shoulders even.",
+    whya:"كل ناحية بتشتغل لوحدها، فالكتفين يفضلوا متساويين.",
+    cue:"Start at ear height, press up and slightly in.",
+    cuea:"ابدأ عند مستوى الودن، واطلع لفوق ولفوق شوية لجوه.",
+    watch:"Arching the lower back.", watcha:"تقوّس الضهر السفلي.",
+    clip:"dumbbell-shoulder-press-45", shape:"p", vid:"dumbbell shoulder press form", sets:3, rest:105, main:false}),
+  E({n:"Cable Curl", ar:"بايسبس كيبل", t:"Biceps", ta:"البايسبس",
+    why:"The cable keeps tension at the bottom too.",
+    whya:"الكيبل بيخلي العضلة مشدودة حتى في آخر الحركة.",
+    cue:"Elbows pinned, curl to shoulder height, three seconds down.",
+    cuea:"الكوع ثابت، اطلع لمستوى الكتف، وانزل في تلات ثواني.",
+    watch:"Elbows swinging forward.", watcha:"الكوع بيتحرك لقدام.",
+    clip:"cable-curl-45", shape:"p", vid:"cable curl biceps form", sets:3, rest:75, main:false}),
+  E({n:"Triceps Pushdown", ar:"دفع الترايسبس", t:"Triceps", ta:"الترايسبس",
+    why:"Direct arm work that the presses do not give you.",
+    whya:"شغل مباشر للذراع مش بتاخده من الدفع.",
+    cue:"Elbows at your sides, push down to straight arms.",
+    cuea:"الكوع جنب جسمك، ادفع لتحت لحد ما الذراعين يفردوا.",
+    watch:"Elbows drifting out.", watcha:"الكوع بيبعد عن جسمك.",
+    clip:null, shape:null, vid:"cable triceps pushdown form", sets:3, rest:75, main:false})
+ ]
+},
+{
+ id:"la", en:"Lower A", ar:"سفلي أ", focus:"Quads, glutes, hamstrings, calves", focusA:"فخذ أمامي، مؤخرة، فخذ خلفي، سمانة",
+ ex:[
+  E({n:"Leg Press", ar:"دفع الأرجل", t:"Quads · glutes", ta:"الفخذ الأمامي · المؤخرة",
+    why:"Heavy leg work with the back supported.",
+    whya:"شغل تقيل للأرجل وضهرك مسنود.",
+    cue:"Knees to 90°, push through the whole foot, do not snap the knees straight.",
+    cuea:"الركبة لـ٩٠ درجة، ادفع بكل القدم، ومتفردش الركبة بعنف.",
+    watch:"Lower back curling off the pad.", watcha:"ضهرك السفلي بيتلوى عن المسند.",
+    clip:"leg-press", shape:"l", vid:"leg press proper form", sets:4, rest:120, main:true}),
+  E({n:"Romanian Deadlift", ar:"الرفعة الرومانية", t:"Hamstrings · glutes · lower back", ta:"الفخذ الخلفي · المؤخرة · أسفل الضهر",
+    why:"The best hinge for hamstrings and glutes.",
+    whya:"أحسن حركة للفخذ الخلفي والمؤخرة.",
+    cue:"Hips back, weight close to the legs, stand tall.",
+    cuea:"الحوض لورا، الوزن جنب الرجل، واقف عدل.",
+    watch:"Rounding the back.", watcha:"ضهرك بيتقوس.",
+    clip:"romanian-deadlift-45", shape:"p", vid:"romanian deadlift dumbbell form", sets:3, rest:120, main:true}),
+  E({n:"Leg Extension", ar:"فرد الأرجل", t:"Quads", ta:"الفخذ الأمامي",
+    why:"Quads alone, with no load on the back.",
+    whya:"الفخذ لوحده من غير حمل على الضهر.",
+    cue:"Extend almost straight, hold a second, three seconds down.",
+    cuea:"افرد لحد ما تقرب من الفرد، استنى ثانية، وانزل في تلات ثواني.",
+    watch:"Kicking the weight up fast.", watcha:"الرفع بسرعة.",
+    clip:"leg-extension-45", shape:"p", vid:"leg extension machine form", sets:3, rest:90, main:false}),
+  E({n:"Hip Thrust", ar:"دفع الحوض", t:"Glutes · hamstrings", ta:"المؤخرة · الفخذ الخلفي",
+    why:"Trains the glutes directly without loading the spine.",
+    whya:"بيشغّل المؤخرة مباشرة من غير حمل على العمود الفقري.",
+    cue:"Push through the heels until the hips are level, squeeze, lower.",
+    cuea:"ادفع بكعبك لحد ما الحوض يبقى في مستوى الكتف، اضغط، وانزل.",
+    watch:"Arching the back at the top.", watcha:"تتقوس لورا في الآخر.",
+    clip:"hip-thrust", shape:"l", vid:"hip thrust proper form", sets:3, rest:90, main:false}),
+  E({n:"Standing Calf Raise", ar:"رفع السمانة واقف", t:"Calves", ta:"السمانة",
+    why:"Calves need full range and slow reps.",
+    whya:"السمانة عايزة مدى كامل وتكرار بطيء.",
+    cue:"Up as high as you can, hold, lower until you feel the stretch.",
+    cuea:"اطلع على أطراف صوابعك، استنى، وانزل لحد ما تحس بالشد.",
+    watch:"Small bouncy reps.", watcha:"نطات صغيرة سريعة.",
+    clip:"standing-calf-raise-45", base2:true, shape:"p", vid:"standing calf raise form", sets:3, rest:60, main:false}),
+  E({n:"Plank", ar:"بلانك", t:"Core", ta:"الوسط",
+    why:"A braced trunk keeps the back safe on the other days.",
+    whya:"وسط مشدود بيحمي ضهرك في باقي الأيام.",
+    cue:"Elbows under the shoulders, ribs down, 30–45 seconds.",
+    cuea:"الكوع تحت الكتف، الضلوع مشدودة، ٣٠–٤٥ ثانية.",
+    watch:"Hips sagging.", watcha:"الحوض بينزل.",
+    clip:null, shape:null, vid:"plank proper form", sets:3, rest:45, main:false})
+ ]
+},
+{
+ id:"ub", en:"Upper B", ar:"علوي ب", focus:"Shoulders, back, chest, arms", focusA:"كتف، ضهر، صدر، ذراع",
+ ex:[
+  E({n:"Shoulder Press Machine", ar:"جهاز دفع الكتف", t:"Front and side delts · triceps", ta:"الكتف الأمامي والجانبي · الترايسبس",
+    why:"Heavy overhead work without balance problems.",
+    whya:"شغل تقيل فوق الراس من غير مشاكل توازن.",
+    cue:"Handles at ear height, press without arching, two seconds down.",
+    cuea:"المقابض عند الودن، ادفع من غير ما تتقوس، وانزل في ثانيتين.",
+    watch:"Bouncing out of the bottom.", watcha:"ترتد من تحت.",
+    clip:"shoulder-press-machine", shape:"l", vid:"shoulder press machine form", sets:3, rest:120, main:true}),
+  E({n:"Single-Arm Dumbbell Row", ar:"سحب دامبل بذراع واحدة", t:"Lats · mid-back · biceps", ta:"اللاتس · وسط الضهر · البايسبس",
+    why:"A longer range, and it evens out your sides.",
+    whya:"مدى أطول، وبيعدّل الفرق بين الناحيتين.",
+    cue:"Pull to your hip, elbow close to the body, lower slowly.",
+    cuea:"اسحب ناحية الحوض، الكوع جنب جسمك، وانزل بالراحة.",
+    watch:"Twisting the torso.", watcha:"تلف جسمك.",
+    clip:"single-arm-dumbbell-row-45", shape:"p", vid:"single arm dumbbell row form", sets:3, rest:105, main:true}),
+  E({n:"Dumbbell Bench Press", ar:"بنش برس دامبل", t:"Chest · triceps · front delts", ta:"الصدر · الترايسبس · الكتف الأمامي",
+    why:"A deeper chest stretch than the machine gives you.",
+    whya:"مدى أعمق للصدر من الجهاز.",
+    cue:"Dumbbells level with the chest, press up and slightly in.",
+    cuea:"الدامبل في مستوى الصدر، واطلع لفوق ولفوق شوية لجوه.",
+    watch:"Dropping the weights too fast.", watcha:"النزول بسرعة.",
+    clip:null, shape:null, vid:"dumbbell bench press form", sets:3, rest:105, main:false}),
+  E({n:"Lateral Raise", ar:"رفعة جانبية", t:"Side delts", ta:"الكتف الجانبي",
+    why:"Side delts give the shoulders width, and presses miss them.",
+    whya:"الكتف الجانبي هو اللي بيعرّض الكتف، والدفع مش بيوصله.",
+    cue:"Lead with the elbows to shoulder height, three seconds down.",
+    cuea:"اطلع بالكوع لمستوى الكتف، وانزل في تلات ثواني.",
+    watch:"Swinging the weight with the hips.", watcha:"الرفع بالحوض.",
+    clip:"lateral-raise-45", shape:"p", vid:"dumbbell lateral raise form", sets:3, rest:60, main:false}),
+  E({n:"Hammer Curl", ar:"هامر كيرل", t:"Biceps · forearms", ta:"البايسبس · الساعد",
+    why:"A neutral grip hits the arm from a new angle.",
+    whya:"المسكة المحايدة بتشغّل الذراع من زاوية مختلفة.",
+    cue:"Palms in, elbows still, lower slowly.",
+    cuea:"الكف لجوه، الكوع ثابت، وانزل بالراحة.",
+    watch:"Leaning back.", watcha:"تترجع لورا.",
+    clip:"hammer-curl-45", shape:"p", vid:"hammer curl form", sets:3, rest:75, main:false}),
+  E({n:"Push-Up", ar:"ضغط", t:"Chest · triceps · core", ta:"الصدر · الترايسبس · الوسط",
+    why:"Pressing and trunk work in one, with no equipment.",
+    whya:"دفع وشغل وسط في نفس الوقت، من غير أدوات.",
+    cue:"Body in one line, chest to a fist off the floor.",
+    cuea:"جسمك خط واحد، صدرك ينزل لحد قبضة من الأرض.",
+    watch:"Hips sagging.", watcha:"الحوض بينزل.",
+    clip:"push-up-45", shape:"p", vid:"push up proper form", sets:2, rest:60, main:false})
+ ]
+},
+{
+ id:"lb", en:"Lower B", ar:"سفلي ب", focus:"Quads, glutes, hamstrings, calves", focusA:"فخذ أمامي، مؤخرة، فخذ خلفي، سمانة",
+ ex:[
+  E({n:"Goblet Squat", ar:"سكوات جوبلت", t:"Quads · glutes · core", ta:"الفخذ الأمامي · المؤخرة · الوسط",
+    why:"Holding the weight in front keeps you upright while you learn the squat.",
+    whya:"الوزن قدامك بيخليك مستقيم وانت بتتعلم السكوات.",
+    cue:"Elbows inside the knees, sit between the hips, stand tall.",
+    cuea:"الكوع جوه الركبة، اقعد بين الحوض، وقف عدل.",
+    watch:"Knees caving in.", watcha:"الركبة بتدخل لجوه.",
+    clip:"goblet-squat-45", shape:"p", vid:"goblet squat form", sets:3, rest:105, main:true}),
+  E({n:"Leg Press", ar:"دفع الأرجل", t:"Quads · glutes", ta:"الفخذ الأمامي · المؤخرة",
+    why:"A second heavy dose for the legs each week.",
+    whya:"جرعة تقيلة تانية للأرجل كل أسبوع.",
+    cue:"Knees to 90°, push through the whole foot, no slamming.",
+    cuea:"الركبة لـ٩٠ درجة، ادفع بكل القدم، ومن غير عنف.",
+    watch:"Lower back curling off the pad.", watcha:"ضهرك السفلي بيتلوى عن المسند.",
+    clip:"leg-press", shape:"l", vid:"leg press proper form", sets:3, rest:120, main:false}),
+  E({n:"Hip Thrust", ar:"دفع الحوض", t:"Glutes · hamstrings", ta:"المؤخرة · الفخذ الخلفي",
+    why:"The glutes drive your hips; this trains them straight.",
+    whya:"المؤخرة هي محرك الحوض، والحركة دي بتشغّلها مباشرة.",
+    cue:"Hips level with the shoulders at the top, squeeze, lower.",
+    cuea:"الحوض في مستوى الكتف في الآخر، اضغط، وانزل.",
+    watch:"Overextending the back.", watcha:"تتقوس لورا بزيادة.",
+    clip:"hip-thrust", shape:"l", vid:"hip thrust proper form", sets:3, rest:90, main:false}),
+  E({n:"Leg Extension", ar:"فرد الأرجل", t:"Quads", ta:"الفخذ الأمامي",
+    why:"Finishes the quads without touching your lower back.",
+    whya:"بيكمّل شغل الفخذ من غير ما يلمس ضهرك السفلي.",
+    cue:"Extend almost straight, hold, three seconds down.",
+    cuea:"افرد لحد ما تقرب من الفرد، استنى، وانزل في تلات ثواني.",
+    watch:"Letting the weight drop.", watcha:"تسيب الوزن ينزل لوحده.",
+    clip:"leg-extension-45", shape:"p", vid:"leg extension machine form", sets:3, rest:90, main:false}),
+  E({n:"Seated Calf Raise", ar:"رفع السمانة قاعد", t:"Calves", ta:"السمانة",
+    why:"A bent knee trains the calf from a different angle than standing.",
+    whya:"الركبة المثنية بتشغّل السمانة من زاوية مختلفة عن الوقوف.",
+    cue:"Up high, hold a second, lower into the stretch.",
+    cuea:"اطلع لفوق، استنى ثانية، وانزل للشد.",
+    watch:"Fast half reps.", watcha:"نُص عدّات سريعة.",
+    clip:"seated-calf-raise-45", base2:true, shape:"p", vid:"seated calf raise form", sets:3, rest:60, main:false}),
+  E({n:"Dead Bug", ar:"ديد باج", t:"Core", ta:"الوسط",
+    why:"It teaches you to keep the trunk still while the limbs move.",
+    whya:"بيعلّمك تثبّت وسطك والذراعين والرجلين بتتحرك.",
+    cue:"Lower back flat, opposite arm and leg out slow, 8 each side.",
+    cuea:"ضهرك ملزوق، ذراع ورجل متعاكسين بالراحة، ٨ لكل ناحية.",
+    watch:"Back arching off the floor.", watcha:"ضهرك بيتقوس عن الأرض.",
+    clip:null, shape:null, vid:"dead bug exercise form", sets:3, rest:45, main:false})
+ ]
+}
+];
+
+
+/* rep ranges per movement */
+var REPS = {
+  "Chest Press Machine":"8–10", "Lat Pulldown":"8–12", "Seated Cable Row":"10–12",
+  "Dumbbell Shoulder Press":"8–12", "Cable Curl":"10–12", "Triceps Pushdown":"10–15",
+  "Leg Press":"8–12", "Romanian Deadlift":"8–10", "Leg Extension":"10–15",
+  "Hip Thrust":"10–12", "Standing Calf Raise":"12–15", "Plank":"30–45 sec",
+  "Shoulder Press Machine":"8–12", "Single-Arm Dumbbell Row":"10–12",
+  "Dumbbell Bench Press":"8–12", "Lateral Raise":"12–15", "Hammer Curl":"10–12",
+  "Push-Up":"10–15", "Goblet Squat":"10–12", "Seated Calf Raise":"12–15", "Dead Bug":"8 / side"
+};
+DAYS.forEach(function(d){ d.ex.forEach(function(ex){ if (REPS[ex.n]) ex.reps = REPS[ex.n]; }); });
+
+function restLabel(sec){
+  var m = Math.floor(sec/60), r = sec % 60;
+  return m + ":" + ("0" + r).slice(-2);
+}
+/* ---------------- state ---------------- */
+var S = {b:0, day:"ua", sets:{}, w:{}, rt:{}, done:{}};
+try { var raw = localStorage.getItem(KEY); if (raw) { var p = JSON.parse(raw); if (p && p.sets) S = p; } } catch(e){}
+if (typeof S.b !== "number") S.b = 0;
+if (!S.sets) S.sets = {}; if (!S.w) S.w = {}; if (!S.rt) S.rt = {}; if (!S.done) S.done = {};
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){} }
+
+function dayObj(id){ for (var i=0;i<DAYS.length;i++) if (DAYS[i].id === id) return DAYS[i]; return DAYS[0]; }
+function setsFor(ex, b){
+  var base = ex.sets || 3;
+  if (b === 0) return base;
+  if (b === 1 || b === 2) return base + (ex.main ? 1 : 0);
+  return Math.max(2, Math.ceil(base/2));
+}
+function sk(ei, si){ return S.day + "|" + S.b + "|" + ei + "|" + si; }
+function esc(v){ return String(v == null ? "" : v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+
+/* ---------------- chrome ---------------- */
+var $ = function(id){ return document.getElementById(id); };
+var blocksEl = $("blocks"), tabsEl = $("tabs"), listEl = $("exlist");
+
+function renderBlocks(){
+  blocksEl.innerHTML = "";
+  BLOCKS.forEach(function(bl, i){
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "bchip" + (i === S.b ? " on" : "");
+    b.innerHTML = bl.en + '<small>أسابيع ' + bl.ar + ' · شدة ' + bl.effort + '</small>';
+    b.addEventListener("click", function(){ S.b = i; save(); renderAll(); });
+    blocksEl.appendChild(b);
+  });
+}
+
+function renderTabs(){
+  tabsEl.innerHTML = "";
+  DAYS.forEach(function(d, i){
+    var t = document.createElement("button");
+    t.type = "button";
+    t.className = "tab" + (d.id === S.day ? " on" : "") + (S.done[d.id + "|" + S.b] ? " done" : "");
+    t.innerHTML = '<div class="d">Day ' + (i+1) + '</div><b>' + d.en + '</b><i>' + d.ar + '</i>';
+    t.addEventListener("click", function(){ S.day = d.id; save(); renderAll(); window.scrollTo({top: $("tracker").offsetTop - 12, behavior:"smooth"}); });
+    tabsEl.appendChild(t);
+  });
+}
+
+/* ---------------- exercise cards ---------------- */
+function videoLink(q){
+  return '<a class="vid" href="https://www.youtube.com/results?search_query=' + encodeURIComponent(q) + '" target="_blank" rel="noopener noreferrer">'
+    + '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>'
+    + 'Watch this move <span class="ar">شوف الحركة</span></a>';
+}
+
+function renderDay(){
+  var d = dayObj(S.day);
+  var bl = BLOCKS[S.b];
+  $("dtitle").innerHTML = d.en + ' <span class="ar">' + d.ar + '</span>';
+  $("dmeta").textContent = bl.en + " · effort " + bl.effort + "/10";
+  listEl.innerHTML = "";
+
+  d.ex.forEach(function(ex, ei){
+    var nSets = setsFor(ex, S.b);
+    var card = document.createElement("section");
+    card.className = "ex";
+
+    var media = "";
+    if (ex.clip){
+      var base = ex.base2 ? CLIPBASE2 : CLIPBASE;
+      media = '<figure class="demo ' + ex.shape + '">'
+        + '<video src="' + base + ex.clip + '.mp4" poster="' + base + ex.clip + '.jpg" autoplay muted loop playsinline preload="metadata" aria-label="' + esc(ex.n) + '"></video>'
+        + '<button class="pause" type="button" aria-label="Pause the demo"><svg width="52" height="52" viewBox="0 0 24 24" fill="#f4ead9"><path d="M8 5v14l11-7z"/></svg></button>'
+        + '</figure>';
+    }
+
+    var setsHtml = "";
+    for (var si=0; si<nSets; si++){
+      var k = sk(ei, si);
+      setsHtml += '<div class="set' + (S.sets[k] ? " on" : "") + '">'
+        + '<span class="n">Set<b>' + (si+1) + '</b></span>'
+        + '<input inputmode="decimal" placeholder="kg" aria-label="Weight set ' + (si+1) + '" value="' + esc(S.w[k] || "") + '" data-w="' + k + '">'
+        + '<span class="rp">' + esc(ex.reps || "8–12") + '</span>'
+        + '<button class="ok" type="button" aria-label="Mark set ' + (si+1) + ' done" data-set="' + k + '" data-ex="' + ei + '" data-si="' + si + '" aria-pressed="' + (S.sets[k] ? "true" : "false") + '">'
+        + '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></button>'
+        + '</div>';
+    }
+
+    card.innerHTML =
+      '<div class="ex-top"><span class="chip on">' + esc(ex.reps || "8–12") + ' reps · ' + nSets + ' sets</span>'
+      + '<span class="chip">Rest ' + restLabel(ex.rest) + '</span></div>'
+      + '<div class="ex-body">'
+      +   '<div class="ex-media">' + media + videoLink(ex.vid) + '</div>'
+      +   '<div class="ex-main">'
+      +     '<h2>' + esc(ex.n) + '<span class="ar">' + esc(ex.ar) + '</span></h2>'
+      +     '<p class="target">' + esc(ex.t) + '<span class="ar">' + esc(ex.ta) + '</span></p>'
+      +     '<div class="why"><span class="k">Why · ليه</span><p>' + esc(ex.why) + '</p><p class="ar">' + esc(ex.whya) + '</p></div>'
+      +     '<p class="cue"><span class="k">How · إزاي</span>' + esc(ex.cue) + '<span class="ar">' + esc(ex.cuea) + '</span></p>'
+      +     '<p class="warn"><b>Watch:</b> ' + esc(ex.watch) + '<span class="ar">خد بالك: ' + esc(ex.watcha) + '</span></p>'
+      +   '</div>'
+      + '</div>'
+      + '<div class="sets">' + setsHtml + '</div>';
+
+    listEl.appendChild(card);
+  });
+
+  bindCards();
+  renderProgress();
+  renderTabs();
+}
+
+function bindCards(){
+  listEl.querySelectorAll("video").forEach(function(v){
+    var btn = v.parentNode.querySelector(".pause");
+    btn.addEventListener("click", function(){
+      if (v.paused){ v.play(); v.parentNode.classList.remove("paused"); }
+      else { v.pause(); v.parentNode.classList.add("paused"); }
+    });
+  });
+  listEl.querySelectorAll("input[data-w]").forEach(function(inp){
+    inp.addEventListener("input", function(){
+      var k = inp.getAttribute("data-w");
+      if (inp.value === "") delete S.w[k]; else S.w[k] = inp.value;
+      save();
+    });
+  });
+  listEl.querySelectorAll("button[data-set]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var k = b.getAttribute("data-set");
+      var ei = Number(b.getAttribute("data-ex"));
+      var on = !S.sets[k];
+      if (on) S.sets[k] = 1; else delete S.sets[k];
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      b.parentNode.classList.toggle("on", on);
+      save(); renderProgress();
+      if (on){
+        var d = dayObj(S.day);
+        startRest((d.ex[ei] && d.ex[ei].rest) || 90);
+      }
+    });
+  });
+}
+
+function countDone(){
+  var n = 0, d = dayObj(S.day);
+  d.ex.forEach(function(ex, ei){
+    for (var si=0; si<setsFor(ex, S.b); si++) if (S.sets[sk(ei, si)]) n++;
+  });
+  return n;
+}
+function countTotal(){
+  var d = dayObj(S.day), t = 0;
+  d.ex.forEach(function(ex){ t += setsFor(ex, S.b); });
+  return t;
+}
+function renderProgress(){
+  $("cnt").innerHTML = countDone() + ' <span style="color:#a2968a;font-size:12px">/ ' + countTotal() + '</span>';
+}
+
+/* ---------------- rest timer ---------------- */
+var rt = $("rt"), digits = $("digits"), dash = $("dash"), pz = $("pz");
+var end = 0, left = 0, paused = false, tick = null, total = 120;
+for (var i=0;i<24;i++) dash.appendChild(document.createElement("i"));
+
+function fmt(s){ s = Math.max(0, Math.ceil(s)); return Math.floor(s/60) + ":" + ("0" + (s%60)).slice(-2); }
+function paint(){
+  digits.textContent = fmt(left);
+  var lit = Math.ceil((left/total) * 24);
+  for (var i=0;i<24;i++) dash.children[i].classList.toggle("lit", i < lit);
+}
+function stopT(){ if (tick) clearInterval(tick); tick = null; }
+function loop(){
+  stopT();
+  tick = setInterval(function(){
+    if (paused) return;
+    left = (end - Date.now())/1000;
+    if (left <= 0){ left = 0; paint(); stopT(); setTimeout(closeRt, 700); return; }
+    paint();
+  }, 200);
+}
+function startRest(sec){
+  total = sec; left = sec; end = Date.now() + sec*1000; paused = false;
+  pz.innerHTML = 'Pause<span class="ar">إيقاف</span>';
+  rt.hidden = false; paint(); loop();
+}
+function closeRt(){ stopT(); rt.hidden = true; }
+pz.addEventListener("click", function(){
+  if (paused){
+    end = Date.now() + left*1000; paused = false;
+    pz.innerHTML = 'Pause<span class="ar">إيقاف</span>';
+  } else {
+    left = (end - Date.now())/1000; paused = true;
+    pz.innerHTML = 'Resume<span class="ar">كمّل</span>';
+  }
+});
+$("plus").addEventListener("click", function(){
+  total += 15;
+  if (paused) left += 15; else end += 15000;
+  paint();
+});
+$("skip").addEventListener("click", closeRt);
+
+/* ---------------- day actions ---------------- */
+$("reset").addEventListener("click", function(){
+  var d = dayObj(S.day);
+  d.ex.forEach(function(ex, ei){
+    for (var si=0; si<setsFor(ex, S.b); si++){ delete S.sets[sk(ei, si)]; }
+  });
+  delete S.done[S.day + "|" + S.b];
+  save(); renderDay();
+});
+$("finish").addEventListener("click", function(){
+  S.done[S.day + "|" + S.b] = Date.now();
+  save(); renderTabs();
+  $("finish").textContent = "Session saved";
+  setTimeout(function(){ $("finish").textContent = "Finish session"; }, 2200);
+});
+
+function renderAll(){ renderBlocks(); renderDay(); }
+renderAll();
+})();
+</script>
+</body>
+</html>
