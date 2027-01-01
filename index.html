@@ -197,6 +197,24 @@ footer{margin-top:70px;padding-top:24px;border-top:1px solid var(--hair-soft);fo
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
 </style>
+<style id="ms-order">
+.stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:26px}
+.stats .stat{border:1px solid var(--hair-soft);border-radius:var(--rad2);background:var(--card2);padding:14px 14px 12px}
+.stats .k{font-size:9.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-4)}
+.stats .v{font-family:'Instrument Serif',Georgia,serif;font-weight:300;font-size:26px;line-height:1.1;margin-top:8px;color:var(--ink)}
+.stats .v small{font-size:12px;color:var(--ink-4);margin-inline-start:2px}
+details.sec>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary::after{content:"+";margin-inline-start:auto;font-size:15px;color:var(--ink-4);font-weight:400;letter-spacing:0}
+details.sec[open]>summary::after{content:"\2013"}
+details.sec>summary:hover{color:var(--ink-2)}
+.ex.warm{border-color:rgba(18,185,129,.34)}
+.wrows{display:grid;gap:8px;margin-top:14px}
+.wrow{display:flex;align-items:flex-start;gap:10px;border:1px solid var(--hair-soft);border-radius:12px;padding:10px 12px;background:rgba(255,255,255,.02)}
+.wrow b{font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-soft);border:1px solid rgba(18,185,129,.3);border-radius:999px;padding:4px 9px;white-space:nowrap;flex:none}
+.wrow span{font-size:13px;line-height:1.6;color:var(--ink-2)}
+.wrow span .ar{display:block;font-size:12px;color:var(--ink-3);margin-top:3px}
+</style>
 </head>
 <body>
 <div class="rail" aria-hidden="true"></div>
@@ -207,57 +225,6 @@ footer{margin-top:70px;padding-top:24px;border-top:1px solid var(--hair-soft);fo
   <p class="sub">General fitness · 4 days a week · 12 weeks
     <span class="ar">لياقة عامة · ٤ أيام في الأسبوع · ١٢ أسبوع</span>
   </p>
-
-  <div class="sec">
-    <div class="sec-h">The plan<span class="ar">الخطة</span></div>
-    <div class="facts">
-      <div class="fact"><span>Split</span><b>Upper / Lower</b><i>علوي / سفلي</i></div>
-      <div class="fact"><span>Sessions</span><b>4 a week</b><i>٤ في الأسبوع</i></div>
-      <div class="fact"><span>Session</span><b>55–65 min</b><i>٥٥–٦٥ دقيقة</i></div>
-      <div class="fact"><span>Equipment</span><b>Machines + DB</b><i>أجهزة ودامبل وكابل</i></div>
-    </div>
-    <p>Every muscle is trained twice a week. Pick any four of your days, one rest day between lower and upper.
-      <span class="ar">كل مجموعة عضلية بتشتغل مرتين في الأسبوع. اختار أي ٤ أيام، ويوم راحة بين السفلي والعلوي.</span>
-    </p>
-  </div>
-
-  <div class="sec">
-    <div class="sec-h">The week<span class="ar">الأسبوع</span></div>
-    <div class="week">
-      <div class="wday"><span>Day 1</span><b>Upper A</b><i>علوي أ</i></div>
-      <div class="wday"><span>Day 2</span><b>Lower A</b><i>سفلي أ</i></div>
-      <div class="wday"><span>Day 3</span><b>Upper B</b><i>علوي ب</i></div>
-      <div class="wday"><span>Day 4</span><b>Lower B</b><i>سفلي ب</i></div>
-    </div>
-    <p>Optional on two off days: 20–30 minutes of easy walking or cycling.
-      <span class="ar">اختياري في يومين راحة: ٢٠–٣٠ دقيقة مشي أو دراجة بالراحة.</span>
-    </p>
-  </div>
-
-  <div class="sec">
-    <div class="sec-h">Before every session<span class="ar">قبل كل جلسة</span></div>
-    <p>5 minutes of easy cardio, then two ramp-up sets on the first exercise: half the weight for 12, then three quarters for 6.
-      <span class="ar">٥ دقايق كارديو خفيف، وبعدها سِتين تسخين على أول تمرين: نص الوزن ١٢ مرة، وبعدها تلات أرباع الوزن ٦ مرات.</span>
-    </p>
-  </div>
-
-  <div class="sec">
-    <div class="sec-h">Twelve weeks<span class="ar">١٢ أسبوع</span></div>
-    <table class="blocks">
-      <tr><th>Weeks</th><th>Sets</th><th>Effort</th><th>What changes</th></tr>
-      <tr><td><b>1–4</b></td><td>3 per exercise</td><td>6–7 / 10</td><td>Learn the machines, log every weight</td></tr>
-      <tr><td><b>5–8</b></td><td>+1 on the big lifts</td><td>7–8 / 10</td><td>Same reps, more weight</td></tr>
-      <tr><td><b>9–11</b></td><td>Same as 5–8</td><td>8–9 / 10</td><td>Last set close to failure</td></tr>
-      <tr><td><b>12</b></td><td>Half</td><td>5–6 / 10</td><td>Deload, then start again heavier</td></tr>
-    </table>
-  </div>
-
-  <div class="sec">
-    <div class="sec-h">Food, in short<span class="ar">الأكل باختصار</span></div>
-    <p>Protein at every meal — about 1.6 g per kilo of bodyweight a day — vegetables twice a day, and water through the session. Sleep 7–8 hours; that is where the training turns into progress.
-      <span class="ar">بروتين في كل وجبة، حوالي ١.٦ جرام لكل كيلو من وزنك في اليوم، وخضار مرتين في اليوم، وماية طول التمرين. نوم ٧–٨ ساعات، وهو اللي بيحوّل التمرين لنتيجة.</span>
-    </p>
-  </div>
 
   <div class="tracker" id="tracker">
     <div class="sec-h">Your sessions <span class="ar">جلساتك</span></div>
@@ -270,6 +237,60 @@ footer{margin-top:70px;padding-top:24px;border-top:1px solid var(--hair-soft);fo
     </div>
     <div id="exlist"></div>
   </div>
+  <div class="stats" id="stats">
+    <div class="stat"><div class="k">Sessions done</div><div class="v" id="statSessions">0<small>/48</small></div></div>
+    <div class="stat"><div class="k">This week</div><div class="v" id="statWeek">0<small>/4</small></div></div>
+    <div class="stat"><div class="k">Last session</div><div class="v" id="statLast" style="font-size:14px">&mdash;</div></div>
+  </div>
+
+
+  <details class="sec"><summary class="sec-h">The plan<span class="ar">الخطة</span></summary>
+    <div class="facts">
+      <div class="fact"><span>Split</span><b>Upper / Lower</b><i>علوي / سفلي</i></div>
+      <div class="fact"><span>Sessions</span><b>4 a week</b><i>٤ في الأسبوع</i></div>
+      <div class="fact"><span>Session</span><b>55–65 min</b><i>٥٥–٦٥ دقيقة</i></div>
+      <div class="fact"><span>Equipment</span><b>Machines + DB</b><i>أجهزة ودامبل وكابل</i></div>
+    </div>
+    <p>Every muscle is trained twice a week. Pick any four of your days, one rest day between lower and upper.
+      <span class="ar">كل مجموعة عضلية بتشتغل مرتين في الأسبوع. اختار أي ٤ أيام، ويوم راحة بين السفلي والعلوي.</span>
+    </p>
+  </details>
+
+  <details class="sec"><summary class="sec-h">The week<span class="ar">الأسبوع</span></summary>
+    <div class="week">
+      <div class="wday"><span>Day 1</span><b>Upper A</b><i>علوي أ</i></div>
+      <div class="wday"><span>Day 2</span><b>Lower A</b><i>سفلي أ</i></div>
+      <div class="wday"><span>Day 3</span><b>Upper B</b><i>علوي ب</i></div>
+      <div class="wday"><span>Day 4</span><b>Lower B</b><i>سفلي ب</i></div>
+    </div>
+    <p>Optional on two off days: 20–30 minutes of easy walking or cycling.
+      <span class="ar">اختياري في يومين راحة: ٢٠–٣٠ دقيقة مشي أو دراجة بالراحة.</span>
+    </p>
+  </details>
+
+  <details class="sec"><summary class="sec-h">Before every session<span class="ar">قبل كل جلسة</span></summary>
+    <p>5 minutes of easy cardio, then two ramp-up sets on the first exercise: half the weight for 12, then three quarters for 6.
+      <span class="ar">٥ دقايق كارديو خفيف، وبعدها سِتين تسخين على أول تمرين: نص الوزن ١٢ مرة، وبعدها تلات أرباع الوزن ٦ مرات.</span>
+    </p>
+  </details>
+
+  <details class="sec"><summary class="sec-h">Twelve weeks<span class="ar">١٢ أسبوع</span></summary>
+    <table class="blocks">
+      <tr><th>Weeks</th><th>Sets</th><th>Effort</th><th>What changes</th></tr>
+      <tr><td><b>1–4</b></td><td>3 per exercise</td><td>6–7 / 10</td><td>Learn the machines, log every weight</td></tr>
+      <tr><td><b>5–8</b></td><td>+1 on the big lifts</td><td>7–8 / 10</td><td>Same reps, more weight</td></tr>
+      <tr><td><b>9–11</b></td><td>Same as 5–8</td><td>8–9 / 10</td><td>Last set close to failure</td></tr>
+      <tr><td><b>12</b></td><td>Half</td><td>5–6 / 10</td><td>Deload, then start again heavier</td></tr>
+    </table>
+  </details>
+
+  <details class="sec"><summary class="sec-h">Food, in short<span class="ar">الأكل باختصار</span></summary>
+    <p>Protein at every meal — about 1.6 g per kilo of bodyweight a day — vegetables twice a day, and water through the session. Sleep 7–8 hours; that is where the training turns into progress.
+      <span class="ar">بروتين في كل وجبة، حوالي ١.٦ جرام لكل كيلو من وزنك في اليوم، وخضار مرتين في اليوم، وماية طول التمرين. نوم ٧–٨ ساعات، وهو اللي بيحوّل التمرين لنتيجة.</span>
+    </p>
+  </details>
+
+  
 
   <footer>Coach Mostafa Shelpaya</footer>
 </div>
@@ -613,6 +634,22 @@ function renderDay(){
   $("dmeta").textContent = bl.en + " · effort " + bl.effort + "/10";
   listEl.innerHTML = "";
 
+  var warm = document.createElement("section");
+  warm.className = "ex warm";
+  warm.innerHTML =
+    '<div class="ex-top"><span class="chip on">First, every session \u00b7 \u0623\u0648\u0644 \u062d\u0627\u062c\u0629</span>'
+    + '<span class="chip">5 min \u00b7 \u0665 \u062f\u0642\u0627\u064a\u0642</span></div>'
+    + '<div class="ex-main"><h2>Warm-up<span class="ar">\u062a\u0633\u062e\u064a\u0646</span></h2>'
+    + '<p class="target">Five minutes of easy cardio, then two ramp-up sets on the first exercise.<span class="ar">\u0665 \u062f\u0642\u0627\u064a\u0642 \u0643\u0627\u0631\u062f\u064a\u0648 \u062e\u0641\u064a\u0641\u060c \u0648\u0628\u0639\u062f\u0647\u0627 \u0633\u0650\u062a\u064a\u0646 \u062a\u0633\u062e\u064a\u0646 \u0639\u0644\u0649 \u0623\u0648\u0644 \u062a\u0645\u0631\u064a\u0646.</span></p>'
+    + '<div class="wrows">'
+    + '<div class="wrow"><b>5 min</b><span>Easy bike or fast walk<span class="ar">\u0639\u062c\u0644\u0629 \u0633\u0647\u0644\u0629 \u0623\u0648 \u0645\u0634\u064a \u0633\u0631\u064a\u0639</span></span></div>'
+    + '<div class="wrow"><b>12</b><span>Ramp-up set on the first exercise, half the weight<span class="ar">\u0633\u0650\u062a \u062a\u0633\u062e\u064a\u0646 \u0639\u0644\u0649 \u0623\u0648\u0644 \u062a\u0645\u0631\u064a\u0646\u060c \u0646\u0635 \u0627\u0644\u0648\u0632\u0646</span></span></div>'
+    + '<div class="wrow"><b>6</b><span>Second ramp-up, three quarters of the weight<span class="ar">\u0633\u0650\u062a \u062a\u0633\u062e\u064a\u0646 \u062a\u0627\u0646\u064a\u060c \u062a\u0644\u0627\u062a \u0623\u0631\u0628\u0627\u0639 \u0627\u0644\u0648\u0632\u0646</span></span></div>'
+    + '</div>'
+    + '<p class="cue"><span class="k">Then start the first set<span class="ar">\u0648\u0628\u0639\u062f\u064a\u0646 \u0627\u0628\u062f\u0623 \u0623\u0648\u0644 \u0645\u062c\u0645\u0648\u0639\u0629</span></span></p>'
+    + '</div>';
+  listEl.appendChild(warm);
+
   d.ex.forEach(function(ex, ei){
     var nSets = setsFor(ex, blk());
     var card = document.createElement("section");
@@ -785,6 +822,17 @@ crumbsEl.addEventListener("click", function(e){
   }
 });
 
+function renderStats(){
+  var keys = Object.keys(S.done || {});
+  var el1 = $("statSessions"), el2 = $("statWeek"), el3 = $("statLast");
+  if (!el1) return;
+  el1.innerHTML = keys.length + '<small>/48</small>';
+  var wk = 0;
+  keys.forEach(function(k){ if (k.indexOf("w" + S.wk + "|") === 0) wk++; });
+  el2.innerHTML = wk + '<small>/4</small>';
+  var dates = keys.map(function(k){ return S.done[k]; }).sort(function(a,b){ return a-b; });
+  el3.textContent = dates.length ? new Date(dates[dates.length-1]).toLocaleDateString(undefined,{month:"short",day:"numeric"}) : "\u2014";
+}
 function renderAll(){
   weeksEl.hidden = (S.wk !== null);
   tabsEl.hidden = !(S.wk !== null && S.day === null);
@@ -794,6 +842,7 @@ function renderAll(){
   else if (S.day === null){ renderDays(); listEl.innerHTML = ""; }
   else { renderDay(); }
   renderProgress();
+  renderStats();
 }
 renderAll();
 })();
