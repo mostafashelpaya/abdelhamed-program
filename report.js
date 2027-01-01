@@ -54,11 +54,14 @@
       if (dayKey(when) === today && String(done[k]) > String(done[hit] || 0)) hit = k;
     }
     if (!hit) return;
-    var parts = hit.split('|'), dayId = parts[0], block = Number(parts[1]) || 0;
+    /* keys are "w<week>|<day>" for a finished day and "w<week>|<day>|<ex>|<set>" per set */
+    var m = /^w(\d+)\|(.+)$/.exec(hit);
+    if (!m) return;
+    var week = Number(m[1]), dayId = m[2], prefix = 'w' + week + '|' + dayId + '|';
     var n = 0;
-    for (var sk in sets) { if (Object.prototype.hasOwnProperty.call(sets, sk) && sk.indexOf(dayId + '|' + block + '|') === 0) n++; }
+    for (var sk in sets) { if (Object.prototype.hasOwnProperty.call(sets, sk) && sk.indexOf(prefix) === 0) n++; }
     var name = DAY_NAMES[dayId] || dayId;
-    reportDone(block + 1, dayId, (n ? n + (n === 1 ? ' set logged · ' : ' sets logged · ') : '') + name);
+    reportDone(week, dayId, (n ? n + (n === 1 ? ' set logged · ' : ' sets logged · ') : '') + name);
   }
 
   /* ---------- the small panel the client sees ----------
