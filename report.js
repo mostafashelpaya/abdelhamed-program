@@ -58,7 +58,7 @@
     var n = 0;
     for (var sk in sets) { if (Object.prototype.hasOwnProperty.call(sets, sk) && sk.indexOf(dayId + '|' + block + '|') === 0) n++; }
     var name = DAY_NAMES[dayId] || dayId;
-    reportDone(block + 1, dayId, (n ? n + ' sets logged · ' : '') + name);
+    reportDone(block + 1, dayId, (n ? n + (n === 1 ? ' set logged · ' : ' sets logged · ') : '') + name);
   }
 
   /* ---------- the small panel the client sees ----------
